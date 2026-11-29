@@ -1,49 +1,53 @@
-# MotorTheorie A
+# MotorTheorie A — geïllustreerde opleiding (v2)
 
-Gratis, onafhankelijk Nederlandstalig leerplatform voor het Belgische motorrijbewijs A, met nadruk op Vlaanderen.
+Onafhankelijke, gratis Nederlandstalige oefensite voor het Belgische motorrijbewijs A, met nadruk op Vlaanderen. Geen account, abonnement of server nodig.
+
+## Inhoud
+
+- **222 originele vragen**, waarvan **93 met eigen SVG-illustraties**.
+- **22 theoriehoofdstukken**, met regels, bronnen en uitgewerkte voorbeelden.
+- **42 voorrangssituaties** in een afzonderlijke oefenmodus: rechtsvoorrang, STOP, B1/B9/B11/B17, lichten, agenten, rotondes, afslaan, tram, bus, fietsers, manoeuvres en gecombineerde gevallen.
+- Verkeerssituaties met voertuigen A–D, rijrichtingen, kruispunten, fietspaden, zebrapaden, rijstroken, wegenwerken, file, spooroverwegen en gladde oppervlakken.
+- Motoronderdelen, banden, stuurbediening, beschermende kleding en verkeersborden in beeld.
+- Oefeningen per hoofdstuk, 25 gemengde situaties, 42 voorrangscases en herhaling van gemaakte fouten.
+- Proefexamens van 50 unieke vragen, met 25 geïllustreerde vragen en 25 andere vragen uit de verkeers- en motorleerstof. Die verdeling is een oefenkeuze en niet de officiële verdeling.
+- Slaaggrens 41/50; één punt verlies per fout of onbeantwoorde vraag.
+- Optionele timer van 15 seconden vanaf weergave (het officiële examen start de antwoordtijd na het voorlezen).
+- Willekeurige volgorde van vragen en opties; volledige antwoordencontrole en lokaal opgeslagen voortgang.
 
 ## Starten
 
-Open `index.html` in een browser. Er is geen account, server, buildproces of externe JavaScript-bibliotheek nodig. Laat `data.js` naast `index.html` staan.
+Open `index.html` in een browser. Houd `data.js` en `scenes.js` in dezelfde map.
 
-Voor lokaal gebruik met een webserver:
+Of draai lokaal:
 ```sh
 python3 -m http.server 8000
 ```
 Ga naar http://localhost:8000.
 
-## Functies
+## Bronnen en beperkingen
 
-- 11 theoriehoofdstukken met kernregels en bronverwijzingen.
-- 110 originele meerkeuzevragen, met uitleg per antwoord.
-- Gemengde oefeningen, hoofdstukquizzen en herhaling van eerder gemaakte fouten.
-- Proefexamen met 50 verschillende vragen uit een bank van 102 verkeers- en motorvragen; examenvragen over het examen zelf worden niet meegenomen.
-- Optionele timer van 15 seconden vanaf weergave (het officiële examen start de antwoordtijd na het voorlezen).
-- Slaaggrens 41/50, één punt verlies per fout of ontbrekend antwoord.
-- Willekeurige volgorde van vragen én antwoorden, resultaat en foutenoverzicht.
-- Lokale voortgang in de browser, zonder verzending naar een server.
-- Zelfgetekende vereenvoudigde verkeersborden en situaties; mobielvriendelijk.
+De vragen en illustraties zijn zelf opgesteld; ze komen niet uit een commerciële vragenbank of officiële examenbank. De illustraties zijn schematisch en niet op schaal. Een pijl geeft de voorgenomen richting aan, niet wie voorrang heeft. De tekst onder iedere illustratie geeft de noodzakelijke context.
 
-## Bronbeleid
+De relevante regels zijn geraadpleegd op 29 november 2026 via de huidige Belgische Wegcode (KB 1 december 1975), Vlaanderen.be, Vlaamse Stichting Verkeerskunde en 112 België. Bij regionale snelheidsvragen wordt Vlaanderen expliciet genoemd. De nieuwe Code van de openbare weg is gepland voor 1 juni 2027. Voor publicatie na wetswijzigingen is herziening nodig.
 
-De vragen zijn zelf geschreven, geen kopieën uit een commerciële vragenbank of officiële examenvragen. Elke vraag heeft een bron-ID en artikel of onderwerp. Zie de bronnen in de applicatie en `data.js`.
+Dit is een uitgebreidere versie maar geen uitputtende, juridisch gecertificeerde of officiële opleiding. De inhoud en de schematische illustraties zijn nog niet onafhankelijk door een rijschool gevalideerd; een echte browser- en toegankelijkheidstest ontbreekt. Gebruik de officiële bronnen wanneer een regel onduidelijk is.
 
-De inhoud is opgesteld op 29 november 2026 aan de hand van de toen geldende regels, met voor regionale snelheidsvragen Vlaanderen als expliciete context. De nieuwe wegcode staat gepland voor 1 juni 2027. Voor publicatie of gebruik na wijzigingen in de regelgeving moeten de vragen, illustraties, bronverwijzingen en theorie opnieuw worden beoordeeld. De eerste versie is geen uitputtende opleiding en is niet juridisch of door een rijschool gecertificeerd. Een foutloze inhoud kan niet worden gegarandeerd.
-
-## Controle
+## Geautomatiseerde controle
 
 ```sh
 node test.mjs
 ```
 
-De test gebruikt uitsluitend ingebouwde Node-modules en controleert de structuur van de vragenbank, de proefexamenselectie en de kernlogica in een gesimuleerde DOM. Een echte browser-, toegankelijkheids- en mobiele visuele test blijft nodig.
+Test zonder externe bibliotheken: vraagstructuur, bronnen, aantallen, SVG-uitvoer, les- en oefenweergave, twintig examensteekproeven, 41/50 versus 40/50, foutenregistratie en geschiedenis in een gesimuleerde DOM. Een echte browserproef blijft noodzakelijk.
 
-## Publiceren via GitHub Pages
+## GitHub Pages
 
-Ga in de GitHub-repository naar Settings → Pages → Build and deployment → Deploy from a branch. Kies `main` en `/ (root)`, en sla op. Publicatie is niet vereist om de site lokaal te gebruiken.
+Settings → Pages → Build and deployment → Deploy from a branch → `main`, `/ (root)` → Save. Na succesvolle publicatie: https://muwattah.github.io/Rijbewijs/.
 
 ## Bestanden
 
-- `index.html`: interface, styling, quiz- en voortgangslogica
-- `data.js`: hoofdstukken, bronnen en vragenbank
-- `test.mjs`: geautomatiseerde kerncontroles
+- `index.html`: interface, styling en quizlogica
+- `data.js`: theorie, bronnen, vragen en scènegegevens
+- `scenes.js`: originele SVG-tekeningen en scène-rendering
+- `test.mjs`: regressietests
