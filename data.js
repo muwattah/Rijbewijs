@@ -33,6 +33,14 @@ window.RIJBEWIJS_DATA = {
     "licence": [
       "Vlaanderen — motorcategorieën",
       "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-a1-a2-of-a-voor-motoren-vanaf-50-cc/welke-motoren-mag-ik-besturen-met-een-rijbewijs-a-a1-of-a2"
+    ],
+    "alcohol": [
+      "Wegverkeerswet van 16 maart 1968",
+      "https://www.wegcode.be/nl/regelgeving/1968031601~invynqx4tj"
+    ],
+    "insurance": [
+      "Wet verplichte aansprakelijkheidsverzekering motorrijtuigen",
+      "https://www.wegcode.be/nl/regelgeving/1989011371~e9i0a75brp"
     ]
   },
   "chapters": [
@@ -75,6 +83,21 @@ window.RIJBEWIJS_DATA = {
       "id": "h8",
       "title": "Examen & verantwoordelijkheid",
       "intro": "Leer de examenvorm en enkele algemene verplichtingen die ook voor motorrijders gelden."
+    },
+    {
+      "id": "h9",
+      "title": "Kwetsbare weggebruikers",
+      "intro": "Bescherm voetgangers, fietsers en andere weggebruikers. Let op zebrapaden, fietspaden en openbaar vervoer."
+    },
+    {
+      "id": "h10",
+      "title": "Autosnelweg, noodsituaties & parkeren",
+      "intro": "Ken de regels bij filevorming, hulpdiensten, versmallingen en het stilstaan of parkeren."
+    },
+    {
+      "id": "h11",
+      "title": "Rijgeschiktheid & verantwoordelijkheid",
+      "intro": "Rijd nuchter, uitgerust en verzekerd. Vermijd afleiding en hinder."
     }
   ],
   "questions": [
@@ -1276,6 +1299,456 @@ window.RIJBEWIJS_DATA = {
       "explanation": "De geplande nieuwe code geldt nog niet; de huidige regels blijven van toepassing.",
       "source": "newlaw",
       "article": "Inwerkingtreding",
+      "visual": null
+    },
+    {
+      "id": "h9-1",
+      "chapter": "h9",
+      "question": "Je nadert een zebrapad zonder verkeerslichten. Een voetganger staat op het punt over te steken. Wat doe je?",
+      "options": [
+        "Voorrang verlenen",
+        "Doorrijden want hij staat nog op het trottoir",
+        "Alleen waarschuwen met de claxon"
+      ],
+      "correct": 0,
+      "explanation": "Bij een ongeregeld zebrapad geef je ook voorrang aan iemand die op het punt staat het te betreden.",
+      "source": "law",
+      "article": "40.4.2",
+      "visual": null
+    },
+    {
+      "id": "h9-2",
+      "chapter": "h9",
+      "question": "Een zebrapad ligt achter een file. Je zou op het zebrapad moeten stoppen. Mag je het oprijden?",
+      "options": [
+        "Nee",
+        "Ja, als ik met één wiel op de strepen sta",
+        "Ja, als er geen voetgangers zijn"
+      ],
+      "correct": 0,
+      "explanation": "Houd een voetgangersoversteekplaats vrij wanneer je er anders moet stoppen.",
+      "source": "law",
+      "article": "40.5",
+      "visual": null
+    },
+    {
+      "id": "h9-3",
+      "chapter": "h9",
+      "question": "Een auto stopt voor een ongeregeld zebrapad. Mag je hem links inhalen?",
+      "options": [
+        "Nee",
+        "Ja, want ik ben smaller",
+        "Ja, met grootlicht"
+      ],
+      "correct": 0,
+      "explanation": "Links inhalen van een bestuurder die voor zo'n oversteekplaats stopt of die nadert is verboden.",
+      "source": "law",
+      "article": "17.2",
+      "visual": null
+    },
+    {
+      "id": "h9-4",
+      "chapter": "h9",
+      "question": "Je slaat een oprit in en kruist daarbij een fietspad. Een fietser gebruikt het pad correct. Wie heeft voorrang?",
+      "options": [
+        "De fietser",
+        "Ik als motorbestuurder",
+        "Wie het snelste rijdt"
+      ],
+      "correct": 0,
+      "explanation": "Wie een fietspad oversteekt, moet de rechtmatige gebruikers ervan voorrang verlenen.",
+      "source": "law",
+      "article": "12.4bis",
+      "visual": null
+    },
+    {
+      "id": "h9-5",
+      "chapter": "h9",
+      "question": "Je nadert een fietsoversteekplaats. Een fietser is al bezig met oversteken. Wat doe je?",
+      "options": [
+        "Matig naderen en zo nodig stoppen",
+        "Versnellen zodat ik eerst ben",
+        "Claxonneren en onverminderd doorrijden"
+      ],
+      "correct": 0,
+      "explanation": "Breng overstekende fietsers niet in gevaar en laat hen hun oversteek beëindigen.",
+      "source": "law",
+      "article": "40ter",
+      "visual": null
+    },
+    {
+      "id": "h9-6",
+      "chapter": "h9",
+      "question": "Binnen de bebouwde kom wil een bus voor je met richtingaanwijzer zijn halte verlaten. Wat doe je?",
+      "options": [
+        "Vertragen en zo nodig stoppen om hem te laten vertrekken",
+        "Onmiddellijk inhalen",
+        "Mijn snelheid verhogen"
+      ],
+      "correct": 0,
+      "explanation": "Binnen de kom moet je de bus gelegenheid geven om de halte te verlaten.",
+      "source": "law",
+      "article": "39",
+      "visual": null
+    },
+    {
+      "id": "h9-7",
+      "chapter": "h9",
+      "question": "Een voetganger moet een obstakel op de rijbaan voorbij. Hoeveel vrije ruimte moet je in beginsel langs het obstakel laten?",
+      "options": [
+        "Minstens 1 meter",
+        "Minstens 30 cm",
+        "Minstens 50 cm"
+      ],
+      "correct": 0,
+      "explanation": "Laat minstens één meter vrij; als dit niet lukt en een voetganger er loopt, passeer dan hoogstens stapvoets.",
+      "source": "law",
+      "article": "40.6",
+      "visual": null
+    },
+    {
+      "id": "h9-8",
+      "chapter": "h9",
+      "question": "Mag je een fietsoversteekplaats oprijden als je door de file waarschijnlijk op de oversteekplaats moet stoppen?",
+      "options": [
+        "Nee",
+        "Ja, zolang er niemand fietst",
+        "Ja, als ik het remlicht laat branden"
+      ],
+      "correct": 0,
+      "explanation": "Een oversteekplaats voor fietsers moet bij opstopping vrij blijven.",
+      "source": "law",
+      "article": "40ter",
+      "visual": null
+    },
+    {
+      "id": "h9-9",
+      "chapter": "h9",
+      "question": "Je nadert spelende kinderen naast de rijbaan. Hoe reageer je?",
+      "options": [
+        "Extra voorzichtig en met aangepaste snelheid",
+        "De limiet blijven rijden ongeacht het risico",
+        "Vertrouwen dat kinderen altijd wachten"
+      ],
+      "correct": 0,
+      "explanation": "Kwetsbare weggebruikers vragen extra aandacht en snelheidsaanpassing.",
+      "source": "law",
+      "article": "10.1, 40",
+      "visual": null
+    },
+    {
+      "id": "h9-10",
+      "chapter": "h9",
+      "question": "Je rijdt op een weg waar een voetganger door een obstakel op de rijbaan loopt. Je kunt geen meter vrije ruimte laten. Hoe snel mag je het obstakel voorbij?",
+      "options": [
+        "Ten hoogste stapvoets",
+        "Ten hoogste 30 km/u",
+        "Ten hoogste 50 km/u"
+      ],
+      "correct": 0,
+      "explanation": "Als de voorgeschreven vrije ruimte onmogelijk is en een voetganger er loopt, passeer dan hoogstens stapvoets.",
+      "source": "law",
+      "article": "40.6",
+      "visual": null
+    },
+    {
+      "id": "h10-1",
+      "chapter": "h10",
+      "question": "Je rijdt op een autosnelweg met twee rijstroken in jouw richting en er vormt zich een file. Waar komt de reddingsstrook?",
+      "options": [
+        "Tussen beide rijstroken",
+        "Op de pechstrook",
+        "Op de linkerrijstrook zelf"
+      ],
+      "correct": 0,
+      "explanation": "Links wijkt naar links, rechts naar rechts; zo ontstaat een doorgang.",
+      "source": "law",
+      "article": "9.8",
+      "visual": null
+    },
+    {
+      "id": "h10-2",
+      "chapter": "h10",
+      "question": "Bij file op een autosnelweg met drie rijstroken in dezelfde richting: waar vormen bestuurders de reddingsstrook?",
+      "options": [
+        "Tussen de meest linkse strook en de strook daarnaast",
+        "Tussen de twee meest rechtse stroken",
+        "Op de uiterst rechtse rijstrook"
+      ],
+      "correct": 0,
+      "explanation": "De bestuurders op de linker rijstrook gaan links, de overige bestuurders wijken rechts uit.",
+      "source": "law",
+      "article": "9.8",
+      "visual": null
+    },
+    {
+      "id": "h10-3",
+      "chapter": "h10",
+      "question": "Een ambulance nadert met het speciale geluidssignaal. Wat doe je?",
+      "options": [
+        "Onmiddellijk doorgang vrijmaken, zo nodig stoppen",
+        "Mijn snelheid houden en voorrang opeisen",
+        "Achter de ambulance aanrijden"
+      ],
+      "correct": 0,
+      "explanation": "Iedere weggebruiker moet voorrang verlenen en ruimte maken.",
+      "source": "law",
+      "article": "38",
+      "visual": null
+    },
+    {
+      "id": "h10-4",
+      "chapter": "h10",
+      "question": "Bij sterk vertraagd verkeer houdt jouw rijstrook op. Waar moet je ritsen?",
+      "options": [
+        "Vlak vóór de versmalling",
+        "Zo vroeg mogelijk, ongeacht de omstandigheden",
+        "Pas voorbij de versmalling"
+      ],
+      "correct": 0,
+      "explanation": "De ritsregel geldt vlak voor de versmalling bij sterk vertraagd verkeer.",
+      "source": "law",
+      "article": "12bis",
+      "visual": null
+    },
+    {
+      "id": "h10-5",
+      "chapter": "h10",
+      "question": "Je rijdt bij sterk vertraagd verkeer op de vrije strook naast een eindigende rijstrook. Wat doe je vlak voor de versmalling?",
+      "options": [
+        "Beurtelings één bestuurder laten invoegen",
+        "Niemand laten invoegen",
+        "Iedereen tegelijk laten invoegen"
+      ],
+      "correct": 0,
+      "explanation": "Bij ritsen laat de doorgaande strook telkens één bestuurder invoegen.",
+      "source": "law",
+      "article": "12bis",
+      "visual": null
+    },
+    {
+      "id": "h10-6",
+      "chapter": "h10",
+      "question": "Mag je op de autosnelweg keren als je je afrit hebt gemist?",
+      "options": [
+        "Nee",
+        "Ja, via de dwarsverbinding",
+        "Ja, op de pechstrook"
+      ],
+      "correct": 0,
+      "explanation": "Keren, achteruitrijden en dwarsverbindingen gebruiken zijn er verboden.",
+      "source": "law",
+      "article": "21.4",
+      "visual": null
+    },
+    {
+      "id": "h10-7",
+      "chapter": "h10",
+      "question": "Mag je zonder noodzaak op de pechstrook van de autosnelweg stoppen om je navigatie in te stellen?",
+      "options": [
+        "Nee",
+        "Ja, zolang ik mijn alarmlichten aanzet",
+        "Ja, als ik korter dan één minuut stop"
+      ],
+      "correct": 0,
+      "explanation": "De autosnelweg is geen plaats om vrijwillig stil te staan buiten de daarvoor ingerichte plaatsen.",
+      "source": "law",
+      "article": "21.4",
+      "visual": null
+    },
+    {
+      "id": "h10-8",
+      "chapter": "h10",
+      "question": "Je wilt op de rijbaan in een tunnel vrijwillig stoppen. Mag dat?",
+      "options": [
+        "Nee",
+        "Ja, met dimlicht",
+        "Ja, als het niet langer dan vijf minuten duurt"
+      ],
+      "correct": 0,
+      "explanation": "Vrijwillig stilstaan en parkeren op de rijbaan in tunnels is verboden.",
+      "source": "law",
+      "article": "24",
+      "visual": null
+    },
+    {
+      "id": "h10-9",
+      "chapter": "h10",
+      "question": "Je wilt vlak bij een kruispunt parkeren, op drie meter van de verlenging van de naastbijgelegen rand van de dwarsrijbaan. Er geldt geen plaatselijke afwijking. Mag dit?",
+      "options": [
+        "Nee",
+        "Ja, motorfietsen zijn uitgezonderd",
+        "Ja, als ik de motor haaks zet"
+      ],
+      "correct": 0,
+      "explanation": "De algemene minimumafstand is vijf meter bij dergelijke kruispunten.",
+      "source": "law",
+      "article": "24",
+      "visual": null
+    },
+    {
+      "id": "h10-10",
+      "chapter": "h10",
+      "question": "Je wilt je motor parkeren op tien meter van een haltebord van de bus, zonder afwijkende regeling. Mag dit?",
+      "options": [
+        "Nee",
+        "Ja, als ik op de rijbaan parkeer",
+        "Ja, want ik neem weinig plaats in"
+      ],
+      "correct": 0,
+      "explanation": "Parkeren is verboden binnen vijftien meter aan beide zijden van een haltebord.",
+      "source": "law",
+      "article": "25.1",
+      "visual": null
+    },
+    {
+      "id": "h11-1",
+      "chapter": "h11",
+      "question": "Vanaf welk alcoholgehalte in het bloed is rijden voor een gewone particuliere motorrijder strafbaar, los van andere tekenen van ongeschiktheid?",
+      "options": [
+        "0,5 gram per liter",
+        "0,8 gram per liter",
+        "1 gram per liter"
+      ],
+      "correct": 0,
+      "explanation": "De algemene strafbaarheidsgrens begint bij 0,5 g/l bloed.",
+      "source": "alcohol",
+      "article": "34 §1",
+      "visual": null
+    },
+    {
+      "id": "h11-2",
+      "chapter": "h11",
+      "question": "Vanaf welke alcoholconcentratie in uitgeademde alveolaire lucht is rijden voor een gewone particuliere motorrijder strafbaar?",
+      "options": [
+        "0,22 mg/l",
+        "0,35 mg/l",
+        "0,5 mg/l"
+      ],
+      "correct": 0,
+      "explanation": "De algemene grens bij ademanalyse begint bij 0,22 mg/l.",
+      "source": "alcohol",
+      "article": "34 §1",
+      "visual": null
+    },
+    {
+      "id": "h11-3",
+      "chapter": "h11",
+      "question": "Je hebt alcohol gedronken en weet niet of je veilig kunt rijden. Wat kies je?",
+      "options": [
+        "Niet rijden en ander vervoer regelen",
+        "Koffie drinken en onmiddellijk rijden",
+        "Kortere rit kiezen"
+      ],
+      "correct": 0,
+      "explanation": "Rijgeschiktheid is essentieel; een lager gemeten gehalte betekent niet automatisch dat rijden veilig is.",
+      "source": "alcohol",
+      "article": "34, 35",
+      "visual": null
+    },
+    {
+      "id": "h11-4",
+      "chapter": "h11",
+      "question": "Je nam een geneesmiddel dat je suf maakt. Mag je rijden als je hierdoor niet meer rijgeschikt bent?",
+      "options": [
+        "Nee",
+        "Ja, met een lagere snelheid",
+        "Ja, als het geneesmiddel legaal is"
+      ],
+      "correct": 0,
+      "explanation": "Ook geneesmiddelen kunnen tot een toestand leiden waarin rijden verboden is.",
+      "source": "alcohol",
+      "article": "35",
+      "visual": null
+    },
+    {
+      "id": "h11-5",
+      "chapter": "h11",
+      "question": "Je merkt dat je uitgeput bent en je aandacht verliest. Wat is de veilige keuze?",
+      "options": [
+        "Op een veilige toegelaten plaats stoppen en rusten",
+        "Sneller rijden zodat ik eerder thuis ben",
+        "Meer op mijn richtingaanwijzer vertrouwen"
+      ],
+      "correct": 0,
+      "explanation": "Een bestuurder moet in staat zijn alle nodige rijhandelingen uit te voeren.",
+      "source": "law",
+      "article": "8.3",
+      "visual": null
+    },
+    {
+      "id": "h11-6",
+      "chapter": "h11",
+      "question": "Welke verzekering is in beginsel verplicht voor je gewone motorfiets op de openbare weg?",
+      "options": [
+        "Burgerlijke aansprakelijkheid motorrijtuigen",
+        "Omniumverzekering",
+        "Rechtsbijstandsverzekering"
+      ],
+      "correct": 0,
+      "explanation": "De wettelijke verzekeringsplicht betreft aansprakelijkheid tegenover derden.",
+      "source": "insurance",
+      "article": "2",
+      "visual": null
+    },
+    {
+      "id": "h11-7",
+      "chapter": "h11",
+      "question": "Mag je de claxon in de bebouwde kom gebruiken omdat een voorligger je irriteert?",
+      "options": [
+        "Nee",
+        "Ja, als ik voorrang heb",
+        "Ja, om hem sneller te laten rijden"
+      ],
+      "correct": 0,
+      "explanation": "Gebruik geluidssignalen alleen in de wettelijk toegelaten omstandigheden, zoals noodzakelijk waarschuwen om een ongeval te voorkomen.",
+      "source": "law",
+      "article": "33.2",
+      "visual": null
+    },
+    {
+      "id": "h11-8",
+      "chapter": "h11",
+      "question": "Je wilt een richtingsverandering uitvoeren met je motor die richtingaanwijzers heeft. Wanneer maak je je voornemen kenbaar?",
+      "options": [
+        "Tijdig vóór de beweging",
+        "Pas wanneer de beweging voltooid is",
+        "Alleen als er achterliggers zijn"
+      ],
+      "correct": 0,
+      "explanation": "Kondig de beweging tijdig aan en beëindig het signaal na de beweging.",
+      "source": "law",
+      "article": "13",
+      "visual": null
+    },
+    {
+      "id": "h11-9",
+      "chapter": "h11",
+      "question": "Je parkeert op een toegelaten plaats. Mag je je motor zonder noodzaak stationair laten draaien?",
+      "options": [
+        "Nee",
+        "Ja, zolang ik erop blijf zitten",
+        "Ja, zolang de motor koud is"
+      ],
+      "correct": 0,
+      "explanation": "De motor in vrijloop laten draaien is alleen toegestaan wanneer dat noodzakelijk is.",
+      "source": "law",
+      "article": "8.6",
+      "visual": null
+    },
+    {
+      "id": "h11-10",
+      "chapter": "h11",
+      "question": "Je komt met een motorfiets bij een kruispunt en wilt afslaan. Is richting aangeven op zich voldoende om de beweging veilig te maken?",
+      "options": [
+        "Nee, controleer ook of ik niemand in gevaar breng",
+        "Ja, knipperen geeft voorrang",
+        "Ja, anderen moeten altijd stoppen"
+      ],
+      "correct": 0,
+      "explanation": "Aankondigen vervangt de voorrangs- en voorzichtigheidsplichten niet.",
+      "source": "law",
+      "article": "12, 13",
       "visual": null
     }
   ]
