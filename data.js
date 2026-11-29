@@ -49,63 +49,82 @@ window.RIJBEWIJS_DATA = {
     "emergencywhen": [
       "112 België — wanneer bellen",
       "https://112.be/nl/wie-en-wanneer-bellen"
+    ],
+    "passengers": [
+      "VSV — passagiers vervoeren",
+      "https://www.veiligverkeer.be/weggebruikers/motors/passagiers-vervoeren/"
+    ],
+    "parking": [
+      "VSV — parkeerregels motoren",
+      "https://www.veiligverkeer.be/weggebruikers/motors/parkeerregels/"
     ]
   },
   "chapters": [
     {
       "id": "h1",
       "title": "Voorrang & kruispunten",
-      "intro": "Leer wanneer je anderen moet laten voorgaan en hoe je veilig een kruispunt nadert."
+      "intro": "Leer wanneer je anderen moet laten voorgaan en hoe je veilig een kruispunt nadert.",
+      "visual": false
     },
     {
       "id": "h2",
       "title": "Snelheid & afstand",
-      "intro": "Ken de limieten in Vlaanderen en pas je snelheid aan het zicht, de weg en het verkeer aan."
+      "intro": "Ken de limieten in Vlaanderen en pas je snelheid aan het zicht, de weg en het verkeer aan.",
+      "visual": false
     },
     {
       "id": "h3",
       "title": "Plaats op de weg & file",
-      "intro": "Oefen positie kiezen, inhalen, filerijden en parkeren met de motor."
+      "intro": "Oefen positie kiezen, inhalen, filerijden en parkeren met de motor.",
+      "visual": false
     },
     {
       "id": "h4",
       "title": "Verkeersborden & lichten",
-      "intro": "Herken klassieke voorrangs- en gebodssignalen. De getekende borden zijn vereenvoudigde oefenillustraties."
+      "intro": "Herken klassieke voorrangs- en gebodssignalen. De getekende borden zijn vereenvoudigde oefenillustraties.",
+      "visual": false
     },
     {
       "id": "h5",
       "title": "Bescherming & zichtbaarheid",
-      "intro": "Onderscheid wettelijke motorkleding van extra aanbevolen bescherming."
+      "intro": "Onderscheid wettelijke motorkleding van extra aanbevolen bescherming.",
+      "visual": false
     },
     {
       "id": "h6",
       "title": "Motorcontrole & techniek",
-      "intro": "Controleer je motor voor vertrek. Gebruik voor exacte onderhoudswaarden de handleiding van jouw motor."
+      "intro": "Controleer je motor voor vertrek. Gebruik voor exacte onderhoudswaarden de handleiding van jouw motor.",
+      "visual": false
     },
     {
       "id": "h7",
       "title": "Bochten & risicoperceptie",
-      "intro": "Anticipeer op beperkt zicht, gladde oppervlakken en fouten van andere weggebruikers."
+      "intro": "Anticipeer op beperkt zicht, gladde oppervlakken en fouten van andere weggebruikers.",
+      "visual": false
     },
     {
       "id": "h8",
       "title": "Examen & verantwoordelijkheid",
-      "intro": "Leer de examenvorm en enkele algemene verplichtingen die ook voor motorrijders gelden."
+      "intro": "Leer de examenvorm en enkele algemene verplichtingen die ook voor motorrijders gelden.",
+      "visual": false
     },
     {
       "id": "h9",
       "title": "Kwetsbare weggebruikers",
-      "intro": "Bescherm voetgangers, fietsers en andere weggebruikers. Let op zebrapaden, fietspaden en openbaar vervoer."
+      "intro": "Bescherm voetgangers, fietsers en andere weggebruikers. Let op zebrapaden, fietspaden en openbaar vervoer.",
+      "visual": false
     },
     {
       "id": "h10",
       "title": "Autosnelweg, noodsituaties & parkeren",
-      "intro": "Ken de regels bij filevorming, hulpdiensten, versmallingen en het stilstaan of parkeren."
+      "intro": "Ken de regels bij filevorming, hulpdiensten, versmallingen en het stilstaan of parkeren.",
+      "visual": false
     },
     {
       "id": "h11",
       "title": "Rijgeschiktheid & verantwoordelijkheid",
-      "intro": "Rijd nuchter, uitgerust en verzekerd. Vermijd afleiding en hinder."
+      "intro": "Rijd nuchter, uitgerust en verzekerd. Vermijd afleiding en hinder.",
+      "visual": false
     },
     {
       "id": "h12",
@@ -354,6 +373,90 @@ window.RIJBEWIJS_DATA = {
           "text": "Een groep van meer dan 50 motorfietsers moet minimaal twee wegkapiteins hebben. Groepen van 15 tot 50 mogen ten minste twee wegkapiteins hebben. De wegkapiteins moeten minimaal 25 zijn.",
           "source": "law",
           "article": "43ter.2–43ter.3"
+        }
+      ]
+    },
+    {
+      "id": "h20",
+      "title": "Complexe voorrang — combinaties en uitzonderingen",
+      "intro": "Combineer verschillende regels in één situatie. Bepaal eerst welke signalisatie geldt, dan de relevante voorrangsplicht en pas daarna de veilige uitvoering.",
+      "visual": true,
+      "lessons": [
+        {
+          "title": "Meerdere verplichtingen",
+          "text": "Bij een conflict moet je alle toepasselijke regels naleven. Voorrang van rechts ontslaat een bestuurder die links afslaat niet van zijn verplichting tegenover tegenliggers. Een manoeuvre, een doorlopend fietspad of een bevoegd persoon kan de gewone analyse veranderen.",
+          "source": "law",
+          "article": "6, 12, 19"
+        },
+        {
+          "title": "Vier bestuurders",
+          "text": "Wanneer vier bestuurders tegelijk van alle vier de richtingen op een gelijkwaardig kruispunt aankomen, heeft ieder een bestuurder rechts. Er is geen vaste wettelijke eerste bestuurder. Rijd alleen door wanneer de situatie veilig en duidelijk is.",
+          "source": "law",
+          "article": "12.2, 12.3.1, 12.5"
+        },
+        {
+          "title": "Knipperlichten",
+          "text": "Een oranjegeel knipperlicht wijzigt de voorrangsregeling niet. Je mag het slechts met dubbele voorzichtigheid passeren. Bij een STOP-bord eronder blijft de stopverplichting dus gelden.",
+          "source": "law",
+          "article": "6.3, 64.1, 67.3"
+        }
+      ]
+    },
+    {
+      "id": "h21",
+      "title": "Parkeren, wegindeling en speciale plaatsen",
+      "intro": "Verschil tussen rijbaan, rijstrook, trottoir en berm; regels voor parkeren en bijzondere wegen.",
+      "visual": true,
+      "lessons": [
+        {
+          "title": "Plaats op de weg",
+          "text": "De rijbaan is het deel van de openbare weg voor voertuigen. Een rijstrook is een deel van de rijbaan afgebakend door markeringen. Een fietspad is geen rijbaan. Motoren gebruiken de rijbaan, behoudens specifieke regels.",
+          "source": "law",
+          "article": "2.1, 2.2, 2.7, 9.1"
+        },
+        {
+          "title": "Stilstaan tegenover parkeren",
+          "text": "Een vrijwillige stop die slechts duurt voor in- of uitstappen of laden/lossen is stilstaan. Langer wachten voor andere redenen is parkeren, ook als je op je motor blijft zitten. Een verkeersnoodzakelijke stop is geen vrijwillig stilstaan.",
+          "source": "law",
+          "article": "2.22, 2.23"
+        },
+        {
+          "title": "Motor parkeren",
+          "text": "Zonder zijspan of aanhangwagen mag een motor haaks staan als de markeringen niet worden overschreden. Parkeren buiten de rijbaan mag zonder andere weggebruikers te hinderen of onveilig te maken. Respecteer ook plaatselijke signalisatie.",
+          "source": "law",
+          "article": "23.2, 23.4"
+        },
+        {
+          "title": "Afstanden",
+          "text": "Parkeren op minder dan 15 m van een bushaltebord is verboden. Op de rijbaan is stilstaan en parkeren binnen vijf meter vóór een oversteekplaats verboden; ook dicht bij kruispunten gelden beperkingen.",
+          "source": "law",
+          "article": "24, 25.1"
+        }
+      ]
+    },
+    {
+      "id": "h22",
+      "title": "Verlichting, passagiers en bagage",
+      "intro": "Motorrijden vraagt specifieke regels voor verlichting, bescherming van de passagier en de afmetingen van de lading.",
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Verlichting",
+          "text": "Overdag bij goed zicht branden dimlicht en rood achterlicht van de gewone motorfiets. Grootlicht is dan niet toegestaan. In duisternis en bij slecht zicht gelden de regels van artikel 30.",
+          "source": "law",
+          "article": "30, 30bis"
+        },
+        {
+          "title": "Passagiers",
+          "text": "Neem niet meer personen mee dan de motor heeft zitplaatsen. Een passagier zit niet in amazonezit, houdt de voeten op de voetsteunen en draagt verplichte bescherming. Extra gewicht beïnvloedt remmen en balans.",
+          "source": "law",
+          "article": "36, 44.4, 44.5"
+        },
+        {
+          "title": "Lading",
+          "text": "Bagage mag zicht, stabiliteit, verlichting, nummerplaat en verkeersveiligheid niet hinderen. Voor een motor zonder zijspan geldt 1,25 m maximale beladen breedte. Lading mag niet vóór de motor uitsteken en maximaal 0,50 m achteraan.",
+          "source": "law",
+          "article": "45.1, 46.1, 46.2"
         }
       ]
     }
@@ -776,7 +879,7 @@ window.RIJBEWIJS_DATA = {
       "correct": 0,
       "explanation": "Haaks parkeren is onder deze voorwaarden toegestaan.",
       "source": "law",
-      "article": "23.3",
+      "article": "23.2",
       "visual": null
     },
     {
@@ -4645,6 +4748,966 @@ window.RIJBEWIJS_DATA = {
           ]
         ]
       },
+      "visual": null
+    },
+    {
+      "id": "h20-1",
+      "chapter": "h20",
+      "question": "Alle vier willen rechtdoor en komen tegelijk aan. Wie heeft volgens de rechtsregel automatisch als enige het recht eerst te rijden?",
+      "options": [
+        "Niemand; iedereen heeft iemand rechts",
+        "A omdat A een motor is",
+        "B omdat B rechts in de tekening staat"
+      ],
+      "correct": 0,
+      "explanation": "Elke bestuurder heeft een andere bestuurder aan zijn rechterkant. De wegcode legt geen vaste eerste bestuurder vast bij deze wederzijdse verplichtingen.",
+      "source": "law",
+      "article": "12.3.1, 12.5",
+      "scene": {
+        "type": "cross",
+        "alt": "Vier bestuurders A, B, C en D naderen een gelijkwaardig kruispunt vanuit respectievelijk onder, rechts, boven en links.",
+        "v": [
+          [
+            "A",
+            "S",
+            "straight",
+            "motor"
+          ],
+          [
+            "B",
+            "E",
+            "straight",
+            "car"
+          ],
+          [
+            "C",
+            "N",
+            "straight",
+            "car"
+          ],
+          [
+            "D",
+            "W",
+            "straight",
+            "car"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-2",
+      "chapter": "h20",
+      "question": "A nadert B5 met een oranjegeel knipperlicht. Wat moet A doen?",
+      "options": [
+        "Volledig stoppen en voorrang verlenen",
+        "Doorrijden zonder te stoppen als de weg vrij is",
+        "Wachten tot groen verschijnt"
+      ],
+      "correct": 0,
+      "explanation": "Een knipperend oranjegeel licht wijzigt de voorrangsregeling niet. B5 blijft gelden.",
+      "source": "law",
+      "article": "6.3, 64.1, 67.3",
+      "scene": {
+        "type": "cross",
+        "alt": "A onderaan nadert een STOP-bord met oranjegeel knipperlicht; B rijdt van links.",
+        "v": [
+          [
+            "A",
+            "S",
+            "straight",
+            "motor"
+          ],
+          [
+            "B",
+            "W",
+            "straight",
+            "car"
+          ]
+        ],
+        "signs": {
+          "S": "B5"
+        },
+        "lights": {
+          "S": "flash"
+        }
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-3",
+      "chapter": "h20",
+      "question": "A rijdt op de weg met B9. B rijdt uit een zijstraat met B5. B is al volledig gestopt. Wie moet B voorrang verlenen?",
+      "options": [
+        "A",
+        "Niemand, B heeft gestopt",
+        "Alleen bestuurders van rechts"
+      ],
+      "correct": 0,
+      "explanation": "Stoppen vervult slechts een deel van B5. B moet nog steeds voorrang verlenen aan verkeer op de kruisende rijbaan.",
+      "source": "law",
+      "article": "12.3.1, 67.3",
+      "scene": {
+        "type": "cross",
+        "alt": "A onderaan volgt B9. B rechts heeft B5 en is volledig gestopt.",
+        "v": [
+          [
+            "A",
+            "S",
+            "straight",
+            "motor"
+          ],
+          [
+            "B",
+            "E",
+            "straight",
+            "car"
+          ]
+        ],
+        "signs": {
+          "S": "B9",
+          "E": "B5"
+        }
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-4",
+      "chapter": "h20",
+      "question": "A en B krijgen allebei groen op dezelfde rijbaan. A wil linksaf, B rechtdoor. Wie moet A laten voorgaan?",
+      "options": [
+        "B",
+        "Niemand, A heeft groen",
+        "B moet voorrang verlenen aan de motor"
+      ],
+      "correct": 0,
+      "explanation": "Een groen licht heft de verplichting tegenover tegenliggers bij links afslaan niet op.",
+      "source": "law",
+      "article": "19.3.3, 61.1",
+      "scene": {
+        "type": "cross",
+        "alt": "A onderaan gaat linksaf op groen; B van boven rijdt rechtdoor op groen.",
+        "v": [
+          [
+            "A",
+            "S",
+            "left",
+            "motor"
+          ],
+          [
+            "B",
+            "N",
+            "straight",
+            "car"
+          ]
+        ],
+        "lights": {
+          "S": "green",
+          "N": "green"
+        }
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-5",
+      "chapter": "h20",
+      "question": "B rijdt uit een private oprit en komt voor A van rechts. Wie moet wachten?",
+      "options": [
+        "B",
+        "A wegens voorrang van rechts",
+        "De bestuurder met het kleinste voertuig"
+      ],
+      "correct": 0,
+      "explanation": "Uit aanpalende eigendom komen is een manoeuvre. B moet andere weggebruikers laten voorgaan.",
+      "source": "law",
+      "article": "12.4",
+      "scene": {
+        "type": "road",
+        "alt": "A rijdt naar rechts. B komt uit een private oprit aan de onderste zijde.",
+        "v": [
+          [
+            "A",
+            120,
+            250,
+            90,
+            "motor",
+            280,
+            250
+          ],
+          [
+            "B",
+            340,
+            346,
+            0,
+            "car",
+            340,
+            236
+          ]
+        ],
+        "notes": [
+          [
+            430,
+            349,
+            "PRIVÉ-OPRIT"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-6",
+      "chapter": "h20",
+      "question": "A rijdt een zijstraat in. Fietser B volgt het doorlopend fietspad in de tegengestelde, toegelaten richting. Wat doet A?",
+      "options": [
+        "B voorrang verlenen",
+        "Doorrijden omdat B tegen A in fietst",
+        "Alleen voorrang aan fietsers die A volgen"
+      ],
+      "correct": 0,
+      "explanation": "Wie een fietspad dwarst, verleent voorrang aan de rechtmatige gebruikers, ook bij toegestaan tweerichtingsverkeer.",
+      "source": "law",
+      "article": "12.4bis, 19.4",
+      "scene": {
+        "type": "cross",
+        "alt": "A van links wil rechtsaf. B fietst op het doorlopend tweerichtingsfietspad van rechts naar links.",
+        "v": [
+          [
+            "A",
+            "W",
+            "right",
+            "motor"
+          ]
+        ],
+        "cycle": true,
+        "extra": [
+          [
+            "B",
+            440,
+            273,
+            270,
+            "bike",
+            185,
+            273
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-7",
+      "chapter": "h20",
+      "question": "A wil van rijstrook veranderen. B rijdt al op de strook waar A heen wil. Wie moet wachten?",
+      "options": [
+        "A",
+        "B omdat A de richtingaanwijzer gebruikt",
+        "B omdat A op een motor rijdt"
+      ],
+      "correct": 0,
+      "explanation": "Wisselen van rijstrook is een manoeuvre; A moet B voorrang geven.",
+      "source": "law",
+      "article": "12.4",
+      "scene": {
+        "type": "lanes",
+        "alt": "A rijdt op de onderste rijstrook naar rechts en wil naar de middelste rijstrook. B rijdt al op die middelste rijstrook.",
+        "v": [
+          [
+            "A",
+            155,
+            265,
+            90,
+            "motor",
+            320,
+            200
+          ],
+          [
+            "B",
+            260,
+            200,
+            90,
+            "car",
+            450,
+            200
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-8",
+      "chapter": "h20",
+      "question": "A moet uit een parkeervak achteruit manoeuvreren. B nadert op de rijbaan. Wie krijgt voorrang?",
+      "options": [
+        "B",
+        "A",
+        "Wie als eerste richting aangeeft"
+      ],
+      "correct": 0,
+      "explanation": "A verricht een manoeuvre en verleent B voorrang.",
+      "source": "law",
+      "article": "12.4",
+      "scene": {
+        "type": "road",
+        "alt": "A staat in een parkeervak en wil achteruit naar de rijbaan; B rijdt naar rechts.",
+        "v": [
+          [
+            "A",
+            310,
+            344,
+            180,
+            "motor",
+            310,
+            250
+          ],
+          [
+            "B",
+            110,
+            250,
+            90,
+            "car",
+            280,
+            250
+          ]
+        ],
+        "parking": true
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-9",
+      "chapter": "h20",
+      "question": "A komt bij een T-kruispunt met B1; B rijdt op de doorlopende weg en komt voor A van links. Wie moet A laten voorgaan?",
+      "options": [
+        "B",
+        "Niemand omdat B van links komt",
+        "Alleen een bestuurder van rechts"
+      ],
+      "correct": 0,
+      "explanation": "B1 geldt voor verkeer op de kruisende weg uit beide richtingen.",
+      "source": "law",
+      "article": "12.3.1, 67.3",
+      "scene": {
+        "type": "cross",
+        "alt": "A van links wil rechtsaf en heeft B1. B van boven rijdt rechtdoor.",
+        "v": [
+          [
+            "A",
+            "W",
+            "right",
+            "motor"
+          ],
+          [
+            "B",
+            "N",
+            "straight",
+            "car"
+          ]
+        ],
+        "t": "T",
+        "signs": {
+          "W": "B1"
+        }
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-10",
+      "chapter": "h20",
+      "question": "A wil het kruispunt op en ziet een bevoegd persoon met de arm rechtop. A bevindt zich nog vóór het kruispunt. Wat doet A?",
+      "options": [
+        "Stoppen",
+        "Doorrijden als A groen ziet",
+        "Alleen stoppen als A voorrang moet geven"
+      ],
+      "correct": 0,
+      "explanation": "Een rechtop gestoken arm betekent stop voor naderende weggebruikers; wie al op het kruispunt is, maakt het vrij.",
+      "source": "law",
+      "article": "4.2, 6.1",
+      "scene": {
+        "type": "cross",
+        "alt": "A nadert van onderen. De bevoegd persoon houdt één arm verticaal omhoog.",
+        "v": [
+          [
+            "A",
+            "S",
+            "straight",
+            "motor"
+          ]
+        ],
+        "agent": "up",
+        "lights": {
+          "S": "green"
+        }
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-11",
+      "chapter": "h20",
+      "question": "Een fietser B rijdt rechtdoor over een doorlopend trottoir/fietspad dat A wil kruisen bij het verlaten van een zijstraat. Wie moet wachten?",
+      "options": [
+        "A",
+        "B",
+        "Beide hebben geen voorrang"
+      ],
+      "correct": 0,
+      "explanation": "A moet voorrang verlenen aan de rechtmatige gebruiker van het fietspad dat A oversteekt.",
+      "source": "law",
+      "article": "12.4bis",
+      "scene": {
+        "type": "cross",
+        "alt": "A nadert van onderen; B fietst van links naar rechts op het doorlopende fietspad.",
+        "v": [
+          [
+            "A",
+            "S",
+            "straight",
+            "motor"
+          ]
+        ],
+        "cycle": true,
+        "extra": [
+          [
+            "B",
+            190,
+            273,
+            90,
+            "bike",
+            470,
+            273
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h20-12",
+      "chapter": "h20",
+      "question": "A wil links afslaan op een gelijkwaardig kruispunt. B van rechts wil rechtdoor. Wat is de eerste voorrangsverplichting van A tegenover B?",
+      "options": [
+        "B voorrang verlenen",
+        "A mag eerst afslaan omdat A richting aangeeft",
+        "B moet altijd de linksafslaande A voorlaten"
+      ],
+      "correct": 0,
+      "explanation": "B komt van rechts. A's voornemen links af te slaan verandert die voorrangsplicht niet.",
+      "source": "law",
+      "article": "12.3.1, 19",
+      "scene": {
+        "type": "cross",
+        "alt": "A onderaan wil linksaf; B rechts rijdt rechtdoor.",
+        "v": [
+          [
+            "A",
+            "S",
+            "left",
+            "motor"
+          ],
+          [
+            "B",
+            "E",
+            "straight",
+            "car"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-1",
+      "chapter": "h21",
+      "question": "A parkeert op de rijbaan twee meter vóór een zebrapad. Mag dat?",
+      "options": [
+        "Nee",
+        "Ja, als A de motor haaks zet",
+        "Ja, als A korter dan één minuut blijft"
+      ],
+      "correct": 0,
+      "explanation": "Op de rijbaan mag je niet stilstaan of parkeren binnen vijf meter vóór een oversteekplaats.",
+      "source": "law",
+      "article": "24.4",
+      "scene": {
+        "type": "road",
+        "alt": "A staat op de rijbaan vóór een zebrapad, op twee meter afstand in de aangegeven rijrichting.",
+        "v": [
+          [
+            "A",
+            288,
+            280,
+            90,
+            "motor",
+            null,
+            null
+          ]
+        ],
+        "zebra": true,
+        "notes": [
+          [
+            285,
+            350,
+            "2 m vóór"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-2",
+      "chapter": "h21",
+      "question": "A wil een passagier laten afstappen aan E1, zonder gevaar of hinder en zonder een andere beperking. Mag A hier kort stilstaan?",
+      "options": [
+        "Ja, E1 verbiedt parkeren maar niet het noodzakelijke stilstaan",
+        "Nee, E1 verbiedt beide",
+        "Ja, A mag er ook onbeperkt parkeren"
+      ],
+      "correct": 0,
+      "explanation": "E1 is parkeerverbod; alleen de voor het uitstappen nodige tijd is stilstaan.",
+      "source": "law",
+      "article": "2.22, 70.2",
+      "scene": {
+        "type": "road",
+        "alt": "A stopt aan de onderste wegkant waar E1 staat om een passagier te laten afstappen.",
+        "v": [
+          [
+            "A",
+            280,
+            282,
+            90,
+            "motor",
+            null,
+            null
+          ]
+        ],
+        "signs": [
+          [
+            180,
+            350,
+            "E1"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-3",
+      "chapter": "h21",
+      "question": "A wil bij E3 stoppen om een passagier te laten afstappen, zonder verkeersnoodzaak. Mag dat?",
+      "options": [
+        "Nee",
+        "Ja, als dit binnen één minuut gebeurt",
+        "Ja, want A is een motorfiets"
+      ],
+      "correct": 0,
+      "explanation": "E3 verbiedt zowel vrijwillig stilstaan als parkeren.",
+      "source": "law",
+      "article": "70.2",
+      "scene": {
+        "type": "road",
+        "alt": "A wil vrijwillig stoppen aan de wegkant waar E3 geldt.",
+        "v": [
+          [
+            "A",
+            280,
+            280,
+            90,
+            "motor",
+            null,
+            null
+          ]
+        ],
+        "signs": [
+          [
+            180,
+            350,
+            "E3"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-4",
+      "chapter": "h21",
+      "question": "A staat vijf minuten op een toegelaten plaats te wachten op een vriend, die nog niet is aangekomen. Is dit stilstaan of parkeren?",
+      "options": [
+        "Parkeren",
+        "Stilstaan",
+        "Een verkeersnoodzakelijke stop"
+      ],
+      "correct": 0,
+      "explanation": "Wachten op iemand die niet bezig is met instappen valt niet onder de beperkte definitie van stilstaan.",
+      "source": "law",
+      "article": "2.22, 2.23",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h21-5",
+      "chapter": "h21",
+      "question": "Mag een motor zonder zijspan of aanhanger haaks op een toegelaten parkeervak staan als de markering gerespecteerd wordt?",
+      "options": [
+        "Ja",
+        "Nee, motoren moeten altijd evenwijdig staan",
+        "Alleen wanneer de motor geen nummerplaat heeft"
+      ],
+      "correct": 0,
+      "explanation": "De wegcode maakt een uitzondering voor motoren zonder zijspan of aanhangwagen.",
+      "source": "law",
+      "article": "23.2",
+      "scene": {
+        "type": "road",
+        "alt": "A staat haaks op de rijbaanrand binnen de afgebakende parkeerstrook.",
+        "v": [
+          [
+            "A",
+            220,
+            341,
+            0,
+            "motor",
+            null,
+            null
+          ]
+        ],
+        "parking": true
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-6",
+      "chapter": "h21",
+      "question": "Mag A zijn motor zo op het trottoir parkeren dat voetgangers er niet meer veilig voorbij kunnen?",
+      "options": [
+        "Nee",
+        "Ja, motoren mogen overal op het trottoir parkeren",
+        "Ja, als A naast de motor blijft"
+      ],
+      "correct": 0,
+      "explanation": "De mogelijkheid buiten de rijbaan te parkeren geldt alleen zonder hinder of onveiligheid.",
+      "source": "law",
+      "article": "23.4",
+      "scene": {
+        "type": "road",
+        "alt": "A staat dwars op het trottoir. Voetganger B moet door het obstakel op de rijbaan komen.",
+        "v": [
+          [
+            "A",
+            320,
+            343,
+            0,
+            "motor",
+            null,
+            null
+          ],
+          [
+            "B",
+            250,
+            344,
+            90,
+            "ped",
+            390,
+            344
+          ]
+        ],
+        "notes": [
+          [
+            460,
+            350,
+            "TROTTOIR"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-7",
+      "chapter": "h21",
+      "question": "A rijdt op de snelweg in een file. Mag A gewoon op de pechstrook langs de file rijden?",
+      "options": [
+        "Nee",
+        "Ja, mits maximaal 50 km/u",
+        "Ja, als A zijn lichten gebruikt"
+      ],
+      "correct": 0,
+      "explanation": "De pechstrook is niet voor normaal filefilteren door motoren.",
+      "source": "law",
+      "article": "9.7, 16.2bis",
+      "scene": {
+        "type": "lanes",
+        "alt": "Autosnelweg met twee of meer rijstroken naar rechts. A wil via de pechstrook rijden.",
+        "v": [
+          [
+            "A",
+            110,
+            340,
+            90,
+            "motor",
+            300,
+            340
+          ],
+          [
+            "B",
+            280,
+            200,
+            90,
+            "car",
+            null,
+            null
+          ],
+          [
+            "C",
+            330,
+            267,
+            90,
+            "car",
+            null,
+            null
+          ]
+        ],
+        "notes": [
+          [
+            435,
+            350,
+            "PECHSTROOK"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-8",
+      "chapter": "h21",
+      "question": "A rijdt in de bebouwde kom naast een fietser B. Welke minimale zijdelingse afstand is vereist?",
+      "options": [
+        "1 m",
+        "0,5 m",
+        "1,5 m"
+      ],
+      "correct": 0,
+      "explanation": "In de bebouwde kom bedraagt de minimumafstand tot een fietser één meter.",
+      "source": "law",
+      "article": "40ter",
+      "scene": {
+        "type": "road",
+        "alt": "A rijdt naast B in de bebouwde kom.",
+        "v": [
+          [
+            "A",
+            190,
+            220,
+            90,
+            "motor",
+            400,
+            220
+          ],
+          [
+            "B",
+            310,
+            275,
+            90,
+            "bike",
+            480,
+            275
+          ]
+        ],
+        "notes": [
+          [
+            320,
+            55,
+            "BINNEN DE KOM"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h21-9",
+      "chapter": "h21",
+      "question": "Mag A een autosnelweg oprijden met een voertuig dat op een horizontale weg geen 70 km/u kan bereiken?",
+      "options": [
+        "Nee",
+        "Ja, op de rechterstrook",
+        "Ja, alleen overdag"
+      ],
+      "correct": 0,
+      "explanation": "Zulke voertuigen zijn niet toegelaten tot autosnelwegen.",
+      "source": "law",
+      "article": "21.1",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h21-10",
+      "chapter": "h21",
+      "question": "Een geopende spitsstrook is niet langer door de signalisatie toegelaten. Mag A erop blijven rijden om de file te passeren?",
+      "options": [
+        "Nee, niet voor gewoon filefilteren",
+        "Ja, als A maximaal 50 rijdt",
+        "Ja, want motoren zijn uitgezonderd"
+      ],
+      "correct": 0,
+      "explanation": "De spitsstrook mag alleen gebruikt worden wanneer de regeling dat toestaat of een wettelijke uitzondering geldt.",
+      "source": "law",
+      "article": "22decies",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-1",
+      "chapter": "h22",
+      "question": "Mag je overdag bij goed zicht op de motor alleen grootlicht gebruiken?",
+      "options": [
+        "Nee, dimlicht en rood achterlicht zijn vereist; grootlicht mag dan niet",
+        "Ja, want je bent beter zichtbaar",
+        "Ja, als er geen tegenliggers zijn"
+      ],
+      "correct": 0,
+      "explanation": "De bijzondere regel voor motorfietsen schrijft overdag dimlicht en rood achterlicht voor.",
+      "source": "law",
+      "article": "30bis",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-2",
+      "chapter": "h22",
+      "question": "Mag de bagage het achterlicht of de nummerplaat afdekken?",
+      "options": [
+        "Nee",
+        "Ja, bij daglicht",
+        "Ja, zolang de bestuurder de bagage ziet"
+      ],
+      "correct": 0,
+      "explanation": "Bagage mag onder andere de lichten, reflectoren of nummerplaat niet onzichtbaar maken.",
+      "source": "law",
+      "article": "45.1",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-3",
+      "chapter": "h22",
+      "question": "Hoe breed mag een beladen motorfiets zonder zijspan in beginsel maximaal zijn?",
+      "options": [
+        "1,25 m",
+        "1,50 m",
+        "2,50 m"
+      ],
+      "correct": 0,
+      "explanation": "De maximale beladen breedte voor een motor zonder zijspan is 1,25 meter.",
+      "source": "law",
+      "article": "46.1.5",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-4",
+      "chapter": "h22",
+      "question": "Hoe ver mag de lading aan de voorzijde van een gewone motorfiets uitsteken?",
+      "options": [
+        "Niet voorbij het vooreinde",
+        "0,50 m",
+        "1 m"
+      ],
+      "correct": 0,
+      "explanation": "De lading van de gewone motorfiets mag niet voorbij het vooreinde uitsteken.",
+      "source": "law",
+      "article": "46.2.1",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-5",
+      "chapter": "h22",
+      "question": "Mag een passagier op de motor met beide benen langs dezelfde kant zitten (amazonezit)?",
+      "options": [
+        "Nee",
+        "Ja, wanneer de passagier zich vasthoudt",
+        "Ja, voor korte ritten"
+      ],
+      "correct": 0,
+      "explanation": "De amazonezit is voor bestuurder en passagier verboden.",
+      "source": "law",
+      "article": "44.5",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-6",
+      "chapter": "h22",
+      "question": "Waar houdt een passagier op de gewone motor zijn voeten tijdens het rijden?",
+      "options": [
+        "Op de voetsteunen",
+        "Vrij bungelend naast de motor",
+        "Op de voetsteunen van de bestuurder"
+      ],
+      "correct": 0,
+      "explanation": "Passagiers moeten hun voeten op de daarvoor bedoelde voetsteunen houden.",
+      "source": "law",
+      "article": "44.5",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-7",
+      "chapter": "h22",
+      "question": "Mag je meer personen vervoeren dan het aantal ingerichte zitplaatsen op de motor?",
+      "options": [
+        "Nee",
+        "Ja, als iedereen een helm draagt",
+        "Ja, met kleine kinderen"
+      ],
+      "correct": 0,
+      "explanation": "Het aantal vervoerde personen mag het aantal ingerichte zitplaatsen niet overschrijden.",
+      "source": "law",
+      "article": "44.4",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-8",
+      "chapter": "h22",
+      "question": "Wat verander je bij rijden met een passagier?",
+      "options": [
+        "Houd rekening met extra gewicht, langere remweg en aangepaste instellingen volgens de handleiding",
+        "Rem zoals altijd en houd minder afstand",
+        "Verlaag de bandenspanning zonder voorschrift"
+      ],
+      "correct": 0,
+      "explanation": "Extra gewicht beïnvloedt het rijgedrag en de remweg. Volg de handleiding voor aanpassingen.",
+      "source": "passengers",
+      "article": "Veilig vervoeren",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-9",
+      "chapter": "h22",
+      "question": "Wanneer mag je de voormistlichten gebruiken?",
+      "options": [
+        "Bij mist, sneeuwval of felle regen",
+        "Altijd als dagrijverlichting",
+        "Alleen bij helder weer"
+      ],
+      "correct": 0,
+      "explanation": "De wegcode beperkt het gebruik van voormistlichten tot deze weersomstandigheden.",
+      "source": "law",
+      "article": "30.1.1",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h22-10",
+      "chapter": "h22",
+      "question": "Wat is de wettelijke grens voor achterwaarts uitstekende lading bij een gewone motorfiets?",
+      "options": [
+        "0,50 m",
+        "1,25 m",
+        "1,50 m"
+      ],
+      "correct": 0,
+      "explanation": "Lading mag maximaal een halve meter achter de motorfiets uitsteken.",
+      "source": "law",
+      "article": "46.2.2",
+      "scene": null,
       "visual": null
     }
   ]
