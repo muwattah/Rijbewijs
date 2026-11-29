@@ -95,10 +95,34 @@ function round(s){
  g+=vehicle(350,365,0,'A','motor')+arrow('M350 337Q375 290 412 266',colors.A)+vehicle(221,192,180,'B','car')+arrow('M221 220Q230 304 320 301',colors.B);
  return g;
 }
+function technical(s){
+ let g=rect(0,0,640,400,'#edf2f2')+rect(0,330,640,70,'#d7e2e2');
+ if(s.diagram==='gear'){
+  g+=circle(320,61,37,'#a8c4d2','stroke="#29434c" stroke-width="4"')+rect(286,62,68,14,'#244652','rx="5"')+path('M278 105L362 105 380 205 260 205Z','#355e77','#203740','stroke-width="3"')+path('M280 110L222 178 238 192 286 146M360 110L418 178 402 192 354 146','#355e77','#203740','stroke-width="3"')+circle(222,193,12,'#273b48')+circle(418,193,12,'#273b48')+path('M270 207L320 207 320 305 279 305Z','#405364','#203740','stroke-width="3"')+path('M320 207L370 207 361 305 320 305Z','#405364','#203740','stroke-width="3"')+rect(267,300,53,30,'#263843','rx="5"')+rect(320,300,53,30,'#263843','rx="5"');
+  const p={helmet:[320,61],jacket:[320,151],gloves:[418,193],pants:[343,256],boots:[345,315]}[s.part];
+  if(p)g+=circle(p[0],p[1],s.part==='jacket'?50:23,'none','stroke="#ed9b24" stroke-width="5"')+line(p[0]+22,p[1],500,p[1],'#b86a0d','stroke-width="3"')+labels(520,p[1],'?');
+ }else if(s.diagram==='tyre'){
+  g+=circle(320,205,128,'#273943','stroke="#14242c" stroke-width="5"')+circle(320,205,72,'#e1e9e9','stroke="#667b84" stroke-width="5"');
+  for(let i=0;i<16;i++)g+='<g transform="rotate('+(i*22.5)+' 320 205)">'+path('M294 82L312 103 330 89','none','#788990','stroke-width="5" stroke-linecap="round"')+'</g>';
+  g+=line(320,78,320,105,'#e6a32e','stroke-width="5"')+line(320,88,487,88,'#b86a0d','stroke-width="3"')+labels(510,88,'?');
+ }else if(s.diagram==='controls'){
+  g+=rect(265,95,110,125,'#d1dce0','rx="15" stroke="#647985" stroke-width="3"')+circle(320,130,26,'#1c3445')+txt(320,136,'0',18,'#fff')+path('M130 160Q225 95 274 167H366Q415 95 510 160','none','#384c58','stroke-width="18" stroke-linecap="round"')+rect(72,144,90,35,'#253541','rx="7"')+rect(478,144,90,35,'#253541','rx="7"')+path('M100 133Q142 115 189 143M540 133Q498 115 451 143','none','#607986','stroke-width="8" stroke-linecap="round"')+rect(177,143,45,36,'#576d78','rx="5"')+rect(418,143,45,36,'#576d78','rx="5"')+rect(429,147,22,12,'#d63e39','rx="3"');
+  const p={clutch:[147,124],frontbrake:[494,124],throttle:[523,160],switch:[440,153]}[s.part];
+  if(p)g+=circle(p[0],p[1],28,'none','stroke="#ee9c26" stroke-width="5"')+line(p[0],p[1]+28,p[0],265,'#b86a0d','stroke-width="3"')+labels(p[0],285,'?');
+  g+=txt(320,320,'Bovenaanzicht · gebruikelijke handbediening',15);
+ }else{
+  g+=circle(155,260,76,'#273943','stroke="#1d2b32" stroke-width="4"')+circle(155,260,54,'#edf2f2','stroke="#738995" stroke-width="5"')+circle(485,260,76,'#273943','stroke="#1d2b32" stroke-width="4"')+circle(485,260,54,'#edf2f2','stroke="#738995" stroke-width="5"');
+  g+=path('M155 260L245 140 352 260H155L230 220H400L430 122 485 260','none','#3f5b69','stroke-width="12" stroke-linecap="round" stroke-linejoin="round"')+path('M230 145Q289 102 362 137L341 191H255Z','#1876aa','#254b65','stroke-width="3"')+rect(170,135,90,17,'#253541','rx="8"')+path('M418 125L402 81H440','none','#314b58','stroke-width="8" stroke-linecap="round"')+rect(271,205,86,57,'#8e9ba1','rx="8" stroke="#354d58" stroke-width="3"')+circle(155,260,26,'#72818b','stroke="#364c57" stroke-width="2"')+circle(485,260,33,'#bac9cf','stroke="#586b75" stroke-width="3"')+path('M155 235L280 235 280 260 155 285Z','none','#192e36','stroke-width="5" stroke-dasharray="4 3"')+path('M218 161L190 221','none','#e5b34d','stroke-width="12" stroke-dasharray="5 3"')+rect(445,105,24,17,'#f8eab0','rx="4" stroke="#334d57"')+rect(169,136,18,10,'#c53737','rx="2"');
+  const p={chain:[216,240],brake:[485,260],shock:[205,193],frontlight:[456,113],engine:[310,232],wheel:[155,260]}[s.part];if(p)g+=circle(p[0],p[1],30,'none','stroke="#ed9b24" stroke-width="5"')+line(p[0],p[1]-30,p[0],65,'#b86a0d','stroke-width="3"')+labels(p[0],45,'?');
+ }
+ return g;
+}
+function signboard(s){return rect(0,0,640,400,'#e8efeb')+'<g transform="translate(320 185) scale(4.5)">'+sign(0,0,s.code)+'</g>';}
+
 function render(s){
  if(!s)return '';
  const defs='<defs>'+Object.values(colors).map(c=>'<marker id="arr'+c.slice(1)+'" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3 0 6Z" fill="'+c+'"/></marker>').join('')+'</defs>';
- let g=s.type==='cross'?cross(s):s.type==='round'?round(s):road(s);
+ let g=s.type==='cross'?cross(s):s.type==='round'?round(s):s.type==='technical'?technical(s):s.type==='sign'?signboard(s):road(s);
  const legend=Object.entries(colors).filter(([id])=>(s.v||[]).some(v=>v[0]===id)||(s.extra||[]).some(v=>v[0]===id)||s.type==='round'&&['A','B'].includes(id)).map(([id,c])=>'<span><i style="background:'+c+'"></i>'+id+(id==='A'?' · jij':'')+'</span>').join('');
  return '<figure class="traffic-scene"><svg viewBox="0 0 640 400" role="img" aria-label="'+esc(s.alt||'Verkeerssituatie met voertuigen en rijrichtingen')+'">'+defs+g+'</svg><figcaption><div class="scene-legend">'+legend+'<span>Stippelpijlen = voorgenomen richting</span></div><div class="scene-caption">'+esc(s.alt||'Schematische situatie, niet op schaal.')+'</div></figcaption></figure>';
 }
