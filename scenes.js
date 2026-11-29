@@ -42,7 +42,7 @@ function sign(x,y,code){
  return '<g transform="translate('+x+' '+y+')">'+s+txt(0,34,code.replace(':',' '),10)+'</g>';
 }
 function light(x,y,on){
- return '<g transform="translate('+x+' '+y+')">'+rect(-10,-23,20,46,'#243139','rx="5" stroke="#f1f1f1"')+['red','amber','green'].map((a,i)=>circle(0,-14+i*14,5,a===on?['#fa424e','#f9bb23','#36d890'][i]:'#67747a','stroke="#1d252a"')).join('')+'</g>';
+ return '<g transform="translate('+x+' '+y+')">'+rect(-10,-23,20,46,'#243139','rx="5" stroke="#f1f1f1"')+['red','amber','green'].map((a,i)=>circle(0,-14+i*14,5,(a===on||(on==='flash'&&a==='amber'))?['#fa424e','#f9bb23','#36d890'][i]:'#67747a','stroke="#1d252a"')).join('')+(on==='flash'?txt(0,36,'KNIPPERT',9):'')+'</g>';
 }
 const crossStarts={N:[291,68,180],E:[553,173,270],S:[349,332,0],W:[87,227,90]};
 const approach={N:[243,104],E:[500,127],S:[397,297],W:[140,273]};
@@ -61,7 +61,7 @@ function cross(s){
  if(s.sidewalk){g+=rect(238,0,20,400,'#ddd3b7')+line(238,0,238,400,'#fff','stroke-width="2"');}
  for(const [a,code] of Object.entries(s.signs||{})){const [x,y]=approach[a];g+=sign(x,y,code);if(code==='B5'){if(a==='S')g+=line(322,272,375,272,'white','stroke-width="5"');if(a==='E')g+=line(390,146,390,198,'white','stroke-width="5"');if(a==='N')g+=line(265,129,318,129,'white','stroke-width="5"');if(a==='W')g+=line(249,202,249,255,'white','stroke-width="5"');}}
  for(const [a,on] of Object.entries(s.lights||{})){const [x,y]=approach[a];g+=light(x+(s.signs?.[a]?32:0),y);}
- if(s.agent){g+=circle(320,200,14,'#e4bc83','stroke="#152d3a" stroke-width="2"')+rect(307,186,26,28,'#255b80','rx="4"')+line(287,200,353,200,'#255b80','stroke-width="9" stroke-linecap="round"')+circle(320,184,8,'#e9bf86','stroke="#152d3a"')+txt(320,232,'AGENT',11,'#fff');}
+ if(s.agent){g+=circle(320,200,14,'#e4bc83','stroke="#152d3a" stroke-width="2"')+rect(307,186,26,28,'#255b80','rx="4"')+(s.agent==='up'?line(334,202,334,155,'#255b80','stroke-width="9" stroke-linecap="round"')+circle(334,152,5,'#e9bf86'):line(287,200,353,200,'#255b80','stroke-width="9" stroke-linecap="round"'))+circle(320,184,8,'#e9bf86','stroke="#152d3a"')+txt(320,232,'AGENT',11,'#fff');}
  for(const v of s.v||[]){const [id,a,m,type]=v;const p=s.positions?.[id]||crossStarts[a];if(!p)continue;const dst=turn[a][m]||turn[a].straight,st=s.positions?.[id]?[p[0],p[1]+(a==='S'?-30:30)]:starts[a],en=ends[dst];let d='M'+st.join(' ')+' ';if(m==='straight')d+='L'+en.join(' ');else d+='Q320 200 '+en.join(' ');g+=arrow(d,colors[id]);g+=vehicle(...p,id,type|| (id==='A'?'motor':'car'));}
  for(const p of s.extra||[]){const [id,x,y,ang,type,dx,dy]=p;if(dx!==undefined)g+=arrow('M'+x+' '+y+'L'+dx+' '+dy,colors[id]);g+=vehicle(x,y,ang,id,type);}
  if(s.block){g+=rect(285,177,70,45,'#c9b58e','rx="4" stroke="#473d33" stroke-width="2"')+txt(320,204,'FILE',12);}
@@ -77,6 +77,9 @@ function road(s){
  if(s.rail){for(let i=0;i<12;i++)g+=rect(305,95+i*19,52,5,'#b2a288');g+=line(319,85,319,315,'#273842','stroke-width="4"')+line(343,85,343,315,'#273842','stroke-width="4"');}
  if(s.obstacle)g+=rect(s.obstacle[0],s.obstacle[1],s.obstacle[2],s.obstacle[3],'#bcb09d','rx="4" stroke="#273842" stroke-width="2"')+txt(s.obstacle[0]+s.obstacle[2]/2,s.obstacle[1]+s.obstacle[3]/2+5,s.obstacle[4]||'WERF',11);
  if(s.merge)g+=path('M440 100H640V168H530Z','#c5cac6','#fff','stroke-width="2"');
+ if(s.driveway)g+=rect(310,300,65,100,'#b8bebb')+line(310,300,310,400,'#e6e9e7','stroke-width="2"')+line(375,300,375,400,'#e6e9e7','stroke-width="2"');
+ if(s.shoulder)g+=rect(0,303,640,65,'#727e84')+line(0,303,640,303,'#fff','stroke-width="4"');
+ if(s.sidewalk)g+=rect(0,306,640,55,'#ddd4bd')+line(0,306,640,306,'#ece8df','stroke-width="3"');
  if(s.parking){g+=rect(0,312,640,55,'#a8b6b7');for(let i=60;i<640;i+=65)g+=line(i,314,i,365,'#fff','stroke-width="2"');}
  if(s.surface==='wet')g+='<g stroke="#86b7d0" stroke-width="2" opacity=".8">'+Array.from({length:22},(_,i)=>'<path d="M'+(15+i*29)+' '+(115+(i*37)%175)+'l16 -6"/>').join('')+'</g>';
  if(s.surface==='oil')g+=path('M300 232q15-24 34-9t33 5q20 25-11 38t-43-6q-21-9-13-28','#263f43','#829b99','stroke-width="2"');
@@ -124,7 +127,8 @@ function render(s){
  const defs='<defs>'+Object.values(colors).map(c=>'<marker id="arr'+c.slice(1)+'" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3 0 6Z" fill="'+c+'"/></marker>').join('')+'</defs>';
  let g=s.type==='cross'?cross(s):s.type==='round'?round(s):s.type==='technical'?technical(s):s.type==='sign'?signboard(s):road(s);
  const legend=Object.entries(colors).filter(([id])=>(s.v||[]).some(v=>v[0]===id)||(s.extra||[]).some(v=>v[0]===id)||s.type==='round'&&['A','B'].includes(id)).map(([id,c])=>'<span><i style="background:'+c+'"></i>'+id+(id==='A'?' · jij':'')+'</span>').join('');
- return '<figure class="traffic-scene"><svg viewBox="0 0 640 400" role="img" aria-label="'+esc(s.alt||'Verkeerssituatie met voertuigen en rijrichtingen')+'">'+defs+g+'</svg><figcaption><div class="scene-legend">'+legend+'<span>Stippelpijlen = voorgenomen richting</span></div><div class="scene-caption">'+esc(s.alt||'Schematische situatie, niet op schaal.')+'</div></figcaption></figure>';
+ const key=(s.type==='technical'||s.type==='sign')?'Schematische illustratie':'Stippelpijlen = voorgenomen richting';
+ return '<figure class="traffic-scene"><svg viewBox="0 0 640 400" role="img" aria-label="'+esc(s.alt||'Verkeerssituatie met voertuigen en rijrichtingen')+'">'+defs+g+'</svg><figcaption><div class="scene-legend">'+legend+'<span>'+key+'</span></div><div class="scene-caption">'+esc(s.alt||'Schematische situatie, niet op schaal.')+'</div></figcaption></figure>';
 }
 window.MotorScenes={render,sign};
 })();
