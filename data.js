@@ -41,6 +41,14 @@ window.RIJBEWIJS_DATA = {
     "insurance": [
       "Wet verplichte aansprakelijkheidsverzekering motorrijtuigen",
       "https://www.wegcode.be/nl/regelgeving/1989011371~e9i0a75brp"
+    ],
+    "emergency": [
+      "112 België — noodoproep",
+      "https://112.be/nl/how-call/hoe-bel-ik-naar-112"
+    ],
+    "emergencywhen": [
+      "112 België — wanneer bellen",
+      "https://112.be/nl/wie-en-wanneer-bellen"
     ]
   },
   "chapters": [
@@ -258,6 +266,96 @@ window.RIJBEWIJS_DATA = {
         }
       ],
       "visual": true
+    },
+    {
+      "id": "h17",
+      "title": "Motoronderdelen, banden en uitrusting in beeld",
+      "intro": "Bekijk de motor, bediening en kleding. Herken onderdelen en weet wat je controleert voor vertrek.",
+      "visual": true,
+      "lessons": [
+        {
+          "title": "Band en velg",
+          "text": "Controleer de band op druk volgens de fabrikant, slijtage en beschadiging. De hoofdgroeven van een gewone motorfietsband moeten minimaal 1,6 mm diep zijn. Een beschadigde band of velg laat je nakijken.",
+          "source": "law",
+          "article": "81.4"
+        },
+        {
+          "title": "Aandrijving en remmen",
+          "text": "Controleer ketting of andere aandrijving, remvloeistof, remblokjes en eventuele lekkages. Gebruik de handleiding voor onderhoudswaarden. Remproblemen laat je eerst verhelpen.",
+          "source": "check",
+          "article": "Motorcontrole"
+        },
+        {
+          "title": "Bediening",
+          "text": "Bij een gangbare handgeschakelde motor bedien je de koppeling links aan het stuur en de voorrem rechts. Het gashandvat zit doorgaans rechts. Afwijkende modellen bestaan; volg het instructieboekje.",
+          "source": "check",
+          "article": "Motorcontrole"
+        },
+        {
+          "title": "Kleding",
+          "text": "De wettelijke uitrusting van gewone motorbestuurders en passagiers omvat een geschikte helm, handschoenen, jas met lange mouwen en lange broek of overall, en laarzen of bottines die de enkels beschermen.",
+          "source": "law",
+          "article": "36"
+        }
+      ]
+    },
+    {
+      "id": "h18",
+      "title": "Borden herkennen — voorrang, verbod en parkeren",
+      "intro": "Oefen het herkennen van borden uit de Belgische wegcode. De tekeningen zijn schematisch; de bron toont de officiële vorm.",
+      "visual": true,
+      "lessons": [
+        {
+          "title": "Voorrang",
+          "text": "B1 = voorrang verlenen; B5 = stoppen en voorrang verlenen; B9 = voorrangsweg; B11 = einde voorrangsweg; B17 = kruispunt met rechtsvoorrang; B19 en B21 regelen een smalle doorgang.",
+          "source": "law",
+          "article": "67.3"
+        },
+        {
+          "title": "Verboden",
+          "text": "C1 verbiedt het inrijden in de aangeduide richting. C3 verbiedt toegang in beide richtingen. Een C43 geeft de maximale snelheid in km/u aan.",
+          "source": "law",
+          "article": "68.3"
+        },
+        {
+          "title": "Parkeren",
+          "text": "E1 betekent parkeerverbod; E3 verbiedt stilstaan en parkeren. Let op de zijde van de weg, onderborden en geldigheidsgebied.",
+          "source": "law",
+          "article": "70.2"
+        }
+      ]
+    },
+    {
+      "id": "h19",
+      "title": "Ongevallen, pech en groepsritten",
+      "intro": "Leer wat je moet doen na een ongeval, bij pech en wanneer je met andere motoren rijdt.",
+      "visual": true,
+      "lessons": [
+        {
+          "title": "Ongeval",
+          "text": "Wie betrokken is bij een ongeval moet de nodige maatregelen nemen voor de verkeersveiligheid. Bij lichamelijk letsel help je slachtoffers, alarmeer je hulpdiensten en volg je hun instructies. Breng jezelf niet in gevaar.",
+          "source": "law",
+          "article": "51, 52"
+        },
+        {
+          "title": "Noodoproep",
+          "text": "Bij een ernstig ongeval met gewonden bel je 112. Geef de exacte locatie, wat er gebeurde, het aantal slachtoffers en hun toestand. Volg de operator en verbreek niet onnodig de verbinding.",
+          "source": "emergency",
+          "article": "Noodoproep"
+        },
+        {
+          "title": "Groepsritten",
+          "text": "Motorrijders mogen op wegen met rijstroken in dezelfde rijstrook geschrankt rijden met voldoende afstand. Op een onverdeelde tweerichtingsweg gebruiken zij maximaal de rechterhelft. Bij onmogelijk kruisen rijden zij zo nodig achter elkaar.",
+          "source": "law",
+          "article": "43ter.1"
+        },
+        {
+          "title": "Wegkapiteins",
+          "text": "Een groep van meer dan 50 motorfietsers moet minimaal twee wegkapiteins hebben. Groepen van 15 tot 50 mogen ten minste twee wegkapiteins hebben. De wegkapiteins moeten minimaal 25 zijn.",
+          "source": "law",
+          "article": "43ter.2–43ter.3"
+        }
+      ]
     }
   ],
   "questions": [
@@ -2015,12 +2113,12 @@ window.RIJBEWIJS_DATA = {
       "chapter": "h12",
       "question": "A en B komen tegelijk aan. Wie heeft voorrang tegenover A?",
       "options": [
-        "A",
         "B",
+        "A",
         "Wie de breedste weg volgt"
       ],
       "correct": 0,
-      "explanation": "B komt voor A van links; A komt voor B van rechts.",
+      "explanation": "Voor A, die naar rechts in de tekening rijdt, komt B van zijn rechterkant (onder). A moet B voorrang verlenen.",
       "source": "law",
       "article": "12.3.1",
       "scene": {
@@ -2542,7 +2640,7 @@ window.RIJBEWIJS_DATA = {
     {
       "id": "h13-9",
       "chapter": "h13",
-      "question": "B krijgt groen, A rood met onderbord B22. A is een gewone motorfiets. Mag A rechts afslaan?",
+      "question": "A wil rechtsaf. Voor A staat rood met B22. A rijdt op een gewone motorfiets. Mag A rechts afslaan?",
       "options": [
         "Nee, B22 is niet voor motorfietsen",
         "Ja, als A voorrang geeft",
@@ -2554,24 +2652,17 @@ window.RIJBEWIJS_DATA = {
       "article": "61.1, 67.3",
       "scene": {
         "type": "cross",
-        "alt": "A rijdt op een gewone motorfiets en wil rechtsaf. Voor A staat rood met B22. B heeft groen.",
+        "alt": "A rijdt op een gewone motorfiets en wil rechtsaf. Voor A staat rood met B22.",
         "v": [
           [
             "A",
             "S",
             "right",
             "motor"
-          ],
-          [
-            "B",
-            "E",
-            "straight",
-            "car"
           ]
         ],
         "lights": {
-          "S": "red",
-          "E": "green"
+          "S": "red"
         },
         "signs": {
           "S": "B22"
@@ -2854,7 +2945,7 @@ window.RIJBEWIJS_DATA = {
       "article": "12.1",
       "scene": {
         "type": "cross",
-        "alt": "A van onderen wil rechtdoor. B is een tram die van rechts naar links over de sporen rijdt.",
+        "alt": "A van onderen wil rechtdoor. B is een tram die van links naar rechts over de sporen rijdt.",
         "v": [
           [
             "A",
@@ -2864,12 +2955,12 @@ window.RIJBEWIJS_DATA = {
           ],
           [
             "B",
-            "E",
+            "W",
             "straight",
             "tram"
           ]
         ],
-        "rail": true
+        "rail": "lower"
       },
       "visual": null
     },
@@ -2948,7 +3039,7 @@ window.RIJBEWIJS_DATA = {
           [
             "B",
             347,
-            250,
+            245,
             0,
             "bike",
             347,
@@ -3086,7 +3177,14 @@ window.RIJBEWIJS_DATA = {
             349,
             170
           ]
-        ]
+        ],
+        "positions": {
+          "A": [
+            349,
+            367,
+            0
+          ]
+        }
       },
       "visual": null
     },
@@ -3348,7 +3446,7 @@ window.RIJBEWIJS_DATA = {
         "lights": [
           [
             255,
-            55,
+            345,
             "red"
           ]
         ]
@@ -3861,6 +3959,691 @@ window.RIJBEWIJS_DATA = {
           ]
         ],
         "zebra": true
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-1",
+      "chapter": "h17",
+      "question": "Welk onderdeel wordt aangeduid?",
+      "options": [
+        "De aandrijfketting",
+        "De voorremschijf",
+        "De voorvork"
+      ],
+      "correct": 0,
+      "explanation": "De ketting brengt bij deze motor de aandrijfkracht naar het achterwiel. Controleer slijtage en spanning volgens de handleiding.",
+      "source": "check",
+      "article": "Aandrijving",
+      "scene": {
+        "type": "technical",
+        "diagram": "motor",
+        "part": "chain",
+        "alt": "Zijaanzicht van een motor. Het gemarkeerde onderdeel loopt tussen motor en achterwiel."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-2",
+      "chapter": "h17",
+      "question": "Welk onderdeel moet hier bij controle op slijtage worden nagekeken?",
+      "options": [
+        "De remschijf en remonderdelen",
+        "De benzinetank",
+        "De uitlaat"
+      ],
+      "correct": 0,
+      "explanation": "De gemarkeerde voorremschijf hoort bij het remsysteem. Controleer ook remblokken en eventuele lekkage.",
+      "source": "check",
+      "article": "Remmen",
+      "scene": {
+        "type": "technical",
+        "diagram": "motor",
+        "part": "brake",
+        "alt": "De cirkel wijst naar de ronde metalen schijf in het voorwiel."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-3",
+      "chapter": "h17",
+      "question": "Wat controleer je bij dit verende onderdeel?",
+      "options": [
+        "Toestand en eventuele lekkage",
+        "Brandstofpeil",
+        "Helmmaat"
+      ],
+      "correct": 0,
+      "explanation": "Controleer de schokdempers en ophanging op gebreken of lekkage.",
+      "source": "check",
+      "article": "Ophanging",
+      "scene": {
+        "type": "technical",
+        "diagram": "motor",
+        "part": "shock",
+        "alt": "De markering ligt op de vering tussen het achterwiel en het frame."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-4",
+      "chapter": "h17",
+      "question": "Wat is de wettelijke minimumdiepte van de hoofdgroeven van de band van een gewone motorfiets?",
+      "options": [
+        "1,6 mm",
+        "1 mm",
+        "3 mm"
+      ],
+      "correct": 0,
+      "explanation": "Voor gewone motorfietsen is de wettelijke grens 1,6 mm; voor bromfietsen geldt een andere grens.",
+      "source": "law",
+      "article": "81.4",
+      "scene": {
+        "type": "technical",
+        "diagram": "tyre",
+        "part": "profile",
+        "alt": "Een motorband met profielgroeven en een markering bij het loopvlak."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-5",
+      "chapter": "h17",
+      "question": "Welke bediening is dit bij een gangbare handgeschakelde motorfiets?",
+      "options": [
+        "De koppelingshendel",
+        "De voorremhendel",
+        "Het gashandvat"
+      ],
+      "correct": 0,
+      "explanation": "De koppeling wordt bij de gangbare indeling met de linkerhand bediend.",
+      "source": "check",
+      "article": "Motorcontrole",
+      "scene": {
+        "type": "technical",
+        "diagram": "controls",
+        "part": "clutch",
+        "alt": "Bovenaanzicht van het stuur; markering op de hendel links."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-6",
+      "chapter": "h17",
+      "question": "Welke bediening wordt hier aangeduid bij de gangbare motorfiets?",
+      "options": [
+        "De voorremhendel",
+        "De koppelingshendel",
+        "De achterremvoetpedaal"
+      ],
+      "correct": 0,
+      "explanation": "De voorrem wordt doorgaans met de rechterhand bediend; raadpleeg je motorhandleiding bij afwijkende systemen.",
+      "source": "check",
+      "article": "Remmen",
+      "scene": {
+        "type": "technical",
+        "diagram": "controls",
+        "part": "frontbrake",
+        "alt": "Bovenaanzicht van het stuur; markering op de hendel rechts."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-7",
+      "chapter": "h17",
+      "question": "Wat is de functie van het gemarkeerde deel bij een gewone motor?",
+      "options": [
+        "Het motortoerental regelen via het gashandvat",
+        "De koppeling ontkoppelen",
+        "De richtingaanwijzer bedienen"
+      ],
+      "correct": 0,
+      "explanation": "Het rechter draaibare handvat is bij een gangbare motor het gas.",
+      "source": "check",
+      "article": "Motorcontrole",
+      "scene": {
+        "type": "technical",
+        "diagram": "controls",
+        "part": "throttle",
+        "alt": "Het rechter handvat is gemarkeerd."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-8",
+      "chapter": "h17",
+      "question": "Wat is wettelijk vereist voor het gemarkeerde kledingonderdeel?",
+      "options": [
+        "Laarzen of bottines die de enkels beschermen",
+        "Sandalen met dikke zolen",
+        "Schoenen die alleen de tenen bedekken"
+      ],
+      "correct": 0,
+      "explanation": "De wegcode verlangt schoeisel dat de enkels beschermt.",
+      "source": "law",
+      "article": "36",
+      "scene": {
+        "type": "technical",
+        "diagram": "gear",
+        "part": "boots",
+        "alt": "Motorkleding met een markering rond de enkel en laars."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-9",
+      "chapter": "h17",
+      "question": "Is dit kledingonderdeel verplicht voor de bestuurder en passagier op een gewone motor?",
+      "options": [
+        "Ja, handschoenen",
+        "Nee, alleen bij regen",
+        "Nee, alleen voor de bestuurder"
+      ],
+      "correct": 0,
+      "explanation": "Handschoenen zijn wettelijk verplicht voor bestuurder en passagier.",
+      "source": "law",
+      "article": "36",
+      "scene": {
+        "type": "technical",
+        "diagram": "gear",
+        "part": "gloves",
+        "alt": "Motorkleding met een markering bij de hand."
+      },
+      "visual": null
+    },
+    {
+      "id": "h17-10",
+      "chapter": "h17",
+      "question": "Welke bescherming is verplicht voor het hoofd van bestuurder en passagier op een gewone motor?",
+      "options": [
+        "Een geschikte gehomologeerde motorhelm",
+        "Een fietshelm",
+        "Een pet met vizier"
+      ],
+      "correct": 0,
+      "explanation": "De helm moet beantwoorden aan de wettelijke voorschriften.",
+      "source": "law",
+      "article": "36",
+      "scene": {
+        "type": "technical",
+        "diagram": "gear",
+        "part": "helmet",
+        "alt": "Motorkleding met een markering bij de helm."
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-1",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Voorrang verlenen",
+        "Verplicht volledig stoppen",
+        "Voorrangsweg"
+      ],
+      "correct": 0,
+      "explanation": "B1 verplicht voorrang te verlenen.",
+      "source": "law",
+      "article": "67.3",
+      "scene": {
+        "type": "sign",
+        "code": "B1",
+        "alt": "Schematisch Belgisch verkeersbord B1"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-2",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Stoppen en voorrang verlenen",
+        "Alleen voorrang verlenen",
+        "Verboden toegang"
+      ],
+      "correct": 0,
+      "explanation": "B5 legt een stopverplichting en voorrangsplicht op.",
+      "source": "law",
+      "article": "67.3",
+      "scene": {
+        "type": "sign",
+        "code": "B5",
+        "alt": "Schematisch Belgisch verkeersbord B5"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-3",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Voorrangsweg",
+        "Einde voorrangsweg",
+        "Voorrang van rechts"
+      ],
+      "correct": 0,
+      "explanation": "B9 duidt een voorrangsweg aan.",
+      "source": "law",
+      "article": "67.3",
+      "scene": {
+        "type": "sign",
+        "code": "B9",
+        "alt": "Schematisch Belgisch verkeersbord B9"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-4",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Einde voorrangsweg",
+        "Voorrangsweg",
+        "Verboden in te rijden"
+      ],
+      "correct": 0,
+      "explanation": "B11 beëindigt de voorrangsweg.",
+      "source": "law",
+      "article": "67.3",
+      "scene": {
+        "type": "sign",
+        "code": "B11",
+        "alt": "Schematisch Belgisch verkeersbord B11"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-5",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Kruispunt waar voorrang van rechts geldt",
+        "Spooroverweg",
+        "Voorrang op alle bestuurders"
+      ],
+      "correct": 0,
+      "explanation": "B17 kondigt een kruispunt met rechtsvoorrang aan.",
+      "source": "law",
+      "article": "67.3",
+      "scene": {
+        "type": "sign",
+        "code": "B17",
+        "alt": "Schematisch Belgisch verkeersbord B17"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-6",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Verboden richting voor iedere bestuurder",
+        "Verboden toegang in beide richtingen",
+        "Parkeren verboden"
+      ],
+      "correct": 0,
+      "explanation": "C1 verbiedt het inrijden in die richting.",
+      "source": "law",
+      "article": "68.3",
+      "scene": {
+        "type": "sign",
+        "code": "C1",
+        "alt": "Schematisch Belgisch verkeersbord C1"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-7",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Verboden toegang in beide richtingen voor iedere bestuurder",
+        "Voorrang verlenen",
+        "Verplicht rechts afslaan"
+      ],
+      "correct": 0,
+      "explanation": "C3 verbiedt toegang in beide richtingen.",
+      "source": "law",
+      "article": "68.3",
+      "scene": {
+        "type": "sign",
+        "code": "C3",
+        "alt": "Schematisch Belgisch verkeersbord C3"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-8",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Maximumsnelheid 70 km/u",
+        "Minimumsnelheid 70 km/u",
+        "Aanbevolen snelheid 70 km/u"
+      ],
+      "correct": 0,
+      "explanation": "C43 stelt de maximumsnelheid vast.",
+      "source": "law",
+      "article": "68.3",
+      "scene": {
+        "type": "sign",
+        "code": "C43:70",
+        "alt": "Schematisch Belgisch verkeersbord C43:70"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-9",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Parkeren verboden",
+        "Stilstaan en parkeren verboden",
+        "Parkeren verplicht"
+      ],
+      "correct": 0,
+      "explanation": "E1 verbiedt parkeren.",
+      "source": "law",
+      "article": "70.2",
+      "scene": {
+        "type": "sign",
+        "code": "E1",
+        "alt": "Schematisch Belgisch verkeersbord E1"
+      },
+      "visual": null
+    },
+    {
+      "id": "h18-10",
+      "chapter": "h18",
+      "question": "Wat betekent dit bord?",
+      "options": [
+        "Stilstaan en parkeren verboden",
+        "Alleen parkeren verboden",
+        "Verplicht stoppen"
+      ],
+      "correct": 0,
+      "explanation": "E3 verbiedt stilstaan en parkeren.",
+      "source": "law",
+      "article": "70.2",
+      "scene": {
+        "type": "sign",
+        "code": "E3",
+        "alt": "Schematisch Belgisch verkeersbord E3"
+      },
+      "visual": null
+    },
+    {
+      "id": "h19-1",
+      "chapter": "h19",
+      "question": "A ziet een ernstig ongeval met gewonden. Welk nummer gebruikt A voor dringende medische hulp?",
+      "options": [
+        "112",
+        "1722",
+        "1207"
+      ],
+      "correct": 0,
+      "explanation": "112 is het noodnummer voor dringende hulpverlening.",
+      "source": "emergencywhen",
+      "article": "Wanneer 112 bellen?",
+      "scene": {
+        "type": "road",
+        "alt": "A nadert een ongeval met een stilstaand voertuig B. Er zijn gewonden.",
+        "v": [
+          [
+            "A",
+            120,
+            250,
+            90,
+            "motor",
+            230,
+            250
+          ],
+          [
+            "B",
+            360,
+            250,
+            50,
+            "car",
+            null,
+            null
+          ]
+        ],
+        "notes": [
+          [
+            430,
+            50,
+            "ONGEVAL"
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h19-2",
+      "chapter": "h19",
+      "question": "A belt na een ongeval. Welke informatie geeft A zeker door?",
+      "options": [
+        "De exacte locatie, wat er gebeurde en de toestand van de slachtoffers",
+        "Alleen het merk van de motor",
+        "Alleen de naam van de verzekeraar"
+      ],
+      "correct": 0,
+      "explanation": "De operator heeft de locatie en informatie over het incident nodig.",
+      "source": "emergency",
+      "article": "Hoe bellen?",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h19-3",
+      "chapter": "h19",
+      "question": "Je bent betrokken bij een ongeval met uitsluitend materiële schade. Moet je maatregelen nemen voor de veiligheid van het verkeer?",
+      "options": [
+        "Ja",
+        "Nee, alleen bij letsel",
+        "Nee, zodra je de motor uitzet"
+      ],
+      "correct": 0,
+      "explanation": "Iedere betrokkene moet maatregelen nemen om het verkeer veilig te houden.",
+      "source": "law",
+      "article": "52.1",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h19-4",
+      "chapter": "h19",
+      "question": "Bij een ongeval met lichamelijk letsel: geldt de algemene verplichting om het betrokken voertuig te verplaatsen altijd?",
+      "options": [
+        "Nee, bij lichamelijk letsel hoeft het voertuig niet te worden verplaatst",
+        "Ja, altijd onmiddellijk",
+        "Ja, ook als hulpverleners anders vragen"
+      ],
+      "correct": 0,
+      "explanation": "Artikel 52.1 maakt een uitzondering op het verplaatsen bij lichamelijk letsel.",
+      "source": "law",
+      "article": "52.1",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h19-5",
+      "chapter": "h19",
+      "question": "A en B rijden in dezelfde rijstrook als groep. Mag dit geschrankt, met voldoende onderlinge afstand?",
+      "options": [
+        "Ja",
+        "Nee, motoren moeten altijd precies achter elkaar rijden",
+        "Ja, maar alleen op de autosnelweg"
+      ],
+      "correct": 0,
+      "explanation": "Op een weg met rijstroken mogen motoren in dezelfde strook geschrankt rijden.",
+      "source": "law",
+      "article": "43ter.1",
+      "scene": {
+        "type": "road",
+        "alt": "A en B rijden geschrankt in dezelfde brede rijstrook naar rechts.",
+        "v": [
+          [
+            "A",
+            170,
+            270,
+            90,
+            "motor",
+            280,
+            270
+          ],
+          [
+            "B",
+            290,
+            220,
+            90,
+            "motor",
+            450,
+            220
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h19-6",
+      "chapter": "h19",
+      "question": "A en B rijden in groep op een onverdeelde tweerichtingsweg. Kunnen zij niet veilig naast elkaar kruisen. Wat doen ze?",
+      "options": [
+        "Zo nodig achter elkaar rijden",
+        "De tegenligger laten stoppen",
+        "De volledige rijbaan innemen"
+      ],
+      "correct": 0,
+      "explanation": "Als kruisen onmogelijk is, moeten groepsrijders desgevallend achter elkaar rijden.",
+      "source": "law",
+      "article": "43ter.1",
+      "scene": {
+        "type": "road",
+        "alt": "A en B rijden naar rechts. Tegenligger C nadert op de andere helft.",
+        "v": [
+          [
+            "A",
+            160,
+            275,
+            90,
+            "motor",
+            300,
+            275
+          ],
+          [
+            "B",
+            260,
+            225,
+            90,
+            "motor",
+            380,
+            225
+          ],
+          [
+            "C",
+            470,
+            150,
+            270,
+            "car",
+            330,
+            150
+          ]
+        ]
+      },
+      "visual": null
+    },
+    {
+      "id": "h19-7",
+      "chapter": "h19",
+      "question": "Een georganiseerde groep van 51 motorfietsers vertrekt. Hoeveel wegkapiteins zijn wettelijk minimaal vereist?",
+      "options": [
+        "Twee",
+        "Eén",
+        "Geen"
+      ],
+      "correct": 0,
+      "explanation": "Een groep van meer dan 50 deelnemers moet minimaal twee wegkapiteins hebben.",
+      "source": "law",
+      "article": "43ter.2",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h19-8",
+      "chapter": "h19",
+      "question": "Hoe oud moet een wegkapitein van een groep motorfietsers minstens zijn?",
+      "options": [
+        "25 jaar",
+        "18 jaar",
+        "21 jaar"
+      ],
+      "correct": 0,
+      "explanation": "De wegcode stelt de minimumleeftijd op 25 jaar.",
+      "source": "law",
+      "article": "43ter.3",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h19-9",
+      "chapter": "h19",
+      "question": "Wat doe je als de operator van 112 je vraagt aan de lijn te blijven?",
+      "options": [
+        "Aan de lijn blijven en de instructies volgen",
+        "Meteen ophangen om opnieuw te bellen",
+        "Alleen antwoorden als de politie arriveert"
+      ],
+      "correct": 0,
+      "explanation": "Volg de aanwijzingen van de noodcentrale.",
+      "source": "emergency",
+      "article": "Noodoproep",
+      "scene": null,
+      "visual": null
+    },
+    {
+      "id": "h19-10",
+      "chapter": "h19",
+      "question": "A ziet een ambulance die met het speciale geluidssignaal nadert. Wat moet A doen?",
+      "options": [
+        "Onmiddellijk doorgang vrijmaken en zo nodig stoppen",
+        "De ambulance volgen door de file",
+        "De ambulance voorrang ontzeggen omdat A groen heeft"
+      ],
+      "correct": 0,
+      "explanation": "De weggebruiker moet voorrang geven en de doorgang vrijmaken voor het prioritaire voertuig dat het speciale geluidstoestel gebruikt.",
+      "source": "law",
+      "article": "38",
+      "scene": {
+        "type": "road",
+        "alt": "A rijdt in vertraagd verkeer. B is een naderend prioritair voertuig met het speciale geluidssignaal.",
+        "v": [
+          [
+            "A",
+            300,
+            250,
+            90,
+            "motor",
+            440,
+            250
+          ],
+          [
+            "B",
+            110,
+            250,
+            90,
+            "bus",
+            240,
+            250
+          ]
+        ],
+        "notes": [
+          [
+            110,
+            345,
+            "SIRENE"
+          ]
+        ]
       },
       "visual": null
     }
