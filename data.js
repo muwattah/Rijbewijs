@@ -64,67 +64,263 @@ window.RIJBEWIJS_DATA = {
       "id": "h1",
       "title": "Voorrang & kruispunten",
       "intro": "Leer wanneer je anderen moet laten voorgaan en hoe je veilig een kruispunt nadert.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Eerst de voorrangsregeling",
+          "text": "Kijk of er een bevoegd persoon, werkende verkeerslichten of voorrangsborden zijn. Pas de rechtsregel pas toe wanneer de signalisatie de voorrang niet anders regelt. Een manoeuvre, afslaan of het kruisen van een fietspad kan bijkomende verplichtingen meebrengen.",
+          "article": "6, 12, 19",
+          "source": "law"
+        },
+        {
+          "title": "Kruispunt naderen",
+          "text": "Nader met voldoende zicht en dubbel voorzichtig. Verleen voorrang zonder de andere weggebruiker te dwingen te remmen of uit te wijken. Rijd pas wanneer je geen ongevalsgevaar veroorzaakt.",
+          "article": "12.2, 12.5",
+          "source": "law"
+        },
+        {
+          "title": "Spoorvoertuigen en rotonde",
+          "text": "Verleen voorrang aan spoorvoertuigen volgens de algemene regel. Bij het oprijden van een rotonde met B1 laat je verkeer op de rotonde voorgaan. Geef richting aan bij het verlaten.",
+          "article": "12.1, 12.3.1, 19.2",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h2",
       "title": "Snelheid & afstand",
       "intro": "Ken de limieten in Vlaanderen en pas je snelheid aan het zicht, de weg en het verkeer aan.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Maximum en veilige snelheid",
+          "text": "Een aangegeven maximum is geen verplicht te rijden snelheid. Houd rekening met zicht, regen, wegdek, verkeer en de mogelijkheid om voor voorzienbare obstakels te stoppen.",
+          "article": "10.1",
+          "source": "law"
+        },
+        {
+          "title": "Vlaamse snelheden",
+          "text": "Zonder afwijkende regeling geldt 50 km/u in de bebouwde kom en 70 km/u op een gewone weg buiten de kom. Op autosnelwegen geldt voor gewone motoren in beginsel 120 km/u. Let op de regionale en plaatselijke verschillen.",
+          "article": "11",
+          "source": "law"
+        },
+        {
+          "title": "Zones",
+          "text": "In een zone 30 geldt 30 km/u tot het einde van de zone. In een woonerf geldt 20 km/u; voetgangers kunnen er de hele breedte gebruiken.",
+          "article": "22bis, 22quater",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h3",
       "title": "Plaats op de weg & file",
       "intro": "Oefen positie kiezen, inhalen, filerijden en parkeren met de motor.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Plaats van de motor",
+          "text": "Een motorfiets mag de hele eigen rijstrook gebruiken. Op een onverdeelde tweerichtingsweg mag hij de rechterhelft gebruiken. Hinder achterliggers die al begonnen zijn met inhalen niet.",
+          "article": "9.3.2",
+          "source": "law"
+        },
+        {
+          "title": "Filteren",
+          "text": "Tussen twee trage of stilstaande rijen maximaal 50 km/u en maximaal 20 km/u snelheidsverschil. Op autosnelwegen en autowegen alleen tussen de twee meest linkse stroken. Houd rekening met oversteekplaatsen.",
+          "article": "16.2bis",
+          "source": "law"
+        },
+        {
+          "title": "Parkeren en lading",
+          "text": "Zonder zijspan of aanhangwagen mag een motor haaks staan als de markeringen worden gerespecteerd. Lading mag maximaal 0,50 m achteraan uitsteken.",
+          "article": "23.2, 46.2.2",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h4",
       "title": "Verkeersborden & lichten",
       "intro": "Herken klassieke voorrangs- en gebodssignalen. De getekende borden zijn vereenvoudigde oefenillustraties.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Voorrangstekens",
+          "text": "B1 = voorrang verlenen, B5 = stoppen en voorrang verlenen. B9 = voorrangsweg, B11 = einde voorrangsweg, B17 = kruispunt met rechtsvoorrang.",
+          "article": "67.3",
+          "source": "law"
+        },
+        {
+          "title": "Lichten",
+          "text": "Bij rood stop je. Vast oranjegeel verplicht stoppen als dat nog veilig kan. Groen is geen toelating een geblokkeerd kruispunt op te rijden. Oranjegeel knipperlicht verandert de voorrang niet.",
+          "article": "14.2, 61.1, 64.1",
+          "source": "law"
+        },
+        {
+          "title": "Wegmarkering",
+          "text": "Een doorlopende witte lengtestreep mag in beginsel niet overschreden worden. Volg toepasselijke tijdelijke markeringen bij wegenwerken.",
+          "article": "72.2, 73",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h5",
       "title": "Bescherming & zichtbaarheid",
       "intro": "Onderscheid wettelijke motorkleding van extra aanbevolen bescherming.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Wettelijke bescherming",
+          "text": "Een gewone motorbestuurder en passagier dragen een geschikte motorhelm, handschoenen, jas met lange mouwen en lange broek of overall, en schoeisel dat de enkels beschermt.",
+          "article": "36",
+          "source": "law"
+        },
+        {
+          "title": "Zichtbaarheid",
+          "text": "Overdag bij goed zicht branden dimlicht en rood achterlicht. Gebruik geen grootlicht in deze omstandigheden.",
+          "article": "30bis",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h6",
       "title": "Motorcontrole & techniek",
       "intro": "Controleer je motor voor vertrek. Gebruik voor exacte onderhoudswaarden de handleiding van jouw motor.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Banden",
+          "text": "Controleer bandenspanning volgens de fabrikant, slijtage, ouderdom, beschadiging en looprichting. De hoofdgroeven hebben minimaal 1,6 mm diepte bij gewone motorfietsen.",
+          "article": "81.4",
+          "source": "law"
+        },
+        {
+          "title": "Remmen",
+          "text": "Controleer slijtage, vloeistofniveau en lekkage. Rijd niet verder met een onveilig remsysteem.",
+          "article": "Remmen",
+          "source": "check"
+        },
+        {
+          "title": "Onderhoud",
+          "text": "Controleer regelmatig verlichting, aandrijving, remmen en ophanging. Volg de handleiding voor jouw specifieke motor.",
+          "article": "Checklist",
+          "source": "check"
+        }
+      ]
     },
     {
       "id": "h7",
       "title": "Bochten & risicoperceptie",
       "intro": "Anticipeer op beperkt zicht, gladde oppervlakken en fouten van andere weggebruikers.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Voor de bocht",
+          "text": "Pas snelheid aan vóór je de bocht ingaat. Bij beperkt zicht moet je extra voorzichtig zijn en op tijd kunnen stoppen voor voorzienbare hindernissen.",
+          "article": "10.1",
+          "source": "law"
+        },
+        {
+          "title": "Grip",
+          "text": "Wees voorzichtig op natte wegmarkeringen, grind, olie, tramsporen en metalen deksels. Vermijd bruuske bewegingen en houd voldoende ruimte.",
+          "article": "10.1",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h8",
       "title": "Examen & verantwoordelijkheid",
       "intro": "Leer de examenvorm en enkele algemene verplichtingen die ook voor motorrijders gelden.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Examenvorm",
+          "text": "50 meerkeuzevragen, minstens 41/50. Per fout of onbeantwoord één punt verlies. De officiële antwoordtijd is 15 seconden nadat de vraag is voorgelezen.",
+          "source": "exam",
+          "article": "Hoe verloopt het theorie-examen?"
+        },
+        {
+          "title": "Attest en herkansen",
+          "text": "Een geslaagd theorie-examen is drie jaar geldig. Herkansen kan niet op dezelfde dag. Bij rechtstreekse toegang A is de minimumleeftijd voor theorie 23 jaar en 9 maanden.",
+          "source": "exam",
+          "article": "Minimumleeftijd en geldigheid"
+        }
+      ]
     },
     {
       "id": "h9",
       "title": "Kwetsbare weggebruikers",
       "intro": "Bescherm voetgangers, fietsers en andere weggebruikers. Let op zebrapaden, fietspaden en openbaar vervoer.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Voetgangers",
+          "text": "Nader zebrapaden zonder verkeersregeling matig en geef voetgangers die erop zijn of op het punt staan over te steken voorrang. Geef voetgangers bij afslaan voorrang op de weg die je oprijdt.",
+          "article": "40.4.2, 19.5",
+          "source": "law"
+        },
+        {
+          "title": "Fietsers",
+          "text": "Bij het kruisen van een fietspad geef je rechtmatige gebruikers voorrang. Laat fietsers die al op een fietsoversteekplaats zijn veilig oversteken. Houd minstens 1 m zijdelings binnen en 1,5 m buiten de kom.",
+          "article": "12.4bis, 40ter",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h10",
       "title": "Autosnelweg, noodsituaties & parkeren",
       "intro": "Ken de regels bij filevorming, hulpdiensten, versmallingen en het stilstaan of parkeren.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Reddingsstrook",
+          "text": "Bij file op een weg met minstens twee rijstroken in dezelfde richting vormen bestuurders links van de linker strook en rechts op de overige stroken een doorgang.",
+          "article": "9.8",
+          "source": "law"
+        },
+        {
+          "title": "Ritsen",
+          "text": "Bij sterk vertraagd verkeer wordt vlak vóór de versmalling beurtelings ingevoegd.",
+          "article": "12bis",
+          "source": "law"
+        },
+        {
+          "title": "Pech en autosnelweg",
+          "text": "Gebruik de pechstrook niet voor normaal filefilteren. Keren of achteruitrijden op de autosnelweg is verboden.",
+          "article": "9.7, 21.4",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h11",
       "title": "Rijgeschiktheid & verantwoordelijkheid",
       "intro": "Rijd nuchter, uitgerust en verzekerd. Vermijd afleiding en hinder.",
-      "visual": false
+      "visual": false,
+      "lessons": [
+        {
+          "title": "Rijgeschiktheid",
+          "text": "Een bestuurder moet in staat zijn alle nodige rijhandelingen uit te voeren. Rijd niet onder invloed of wanneer vermoeidheid of medicatie je rijgeschiktheid aantast.",
+          "article": "8.3",
+          "source": "law"
+        },
+        {
+          "title": "Afleiding",
+          "text": "Gebruik, houd of manipuleer tijdens het rijden geen los mobiel elektronisch apparaat met scherm. Houd aandacht bij de verkeerssituatie.",
+          "article": "8.4",
+          "source": "law"
+        },
+        {
+          "title": "Aankondigen",
+          "text": "Kondig een manoeuvre of richtingsverandering tijdig aan. Richting aangeven verleent geen voorrang.",
+          "article": "13, 12.4",
+          "source": "law"
+        }
+      ]
     },
     {
       "id": "h12",
@@ -3109,7 +3305,8 @@ window.RIJBEWIJS_DATA = {
             343,
             "BUSHALTE"
           ]
-        ]
+        ],
+        "busStop": true
       },
       "visual": null
     },
@@ -3826,7 +4023,7 @@ window.RIJBEWIJS_DATA = {
     {
       "id": "h16-5",
       "chapter": "h16",
-      "question": "A nadert een zijstraat achter een bestelwagen die het zicht belemmert. Welke reactie past?",
+      "question": "Een geparkeerde bestelwagen belemmert je zicht op de zijstraat rechts. Welke reactie past?",
       "options": [
         "Vertragen en anticiperen op verborgen verkeer",
         "De maximumsnelheid behouden ongeacht zicht",
@@ -3838,7 +4035,7 @@ window.RIJBEWIJS_DATA = {
       "article": "10.1, 12.2",
       "scene": {
         "type": "cross",
-        "alt": "A onderaan nadert een zijstraat. Een bestelwagen belemmert het zicht naar rechts.",
+        "alt": "A onderaan nadert een kruispunt. Een bestelwagen staat geparkeerd bij de rechter zijstraat en belemmert het zicht.",
         "v": [
           [
             "A",
@@ -3850,12 +4047,10 @@ window.RIJBEWIJS_DATA = {
         "extra": [
           [
             "B",
-            430,
-            238,
-            270,
-            "bus",
-            null,
-            null
+            440,
+            288,
+            90,
+            "van"
           ]
         ]
       },
@@ -4652,7 +4847,8 @@ window.RIJBEWIJS_DATA = {
             330,
             150
           ]
-        ]
+        ],
+        "unmarked": true
       },
       "visual": null
     },
@@ -4735,7 +4931,7 @@ window.RIJBEWIJS_DATA = {
             110,
             250,
             90,
-            "bus",
+            "ambulance",
             240,
             250
           ]
@@ -4950,7 +5146,8 @@ window.RIJBEWIJS_DATA = {
             349,
             "PRIVÉ-OPRIT"
           ]
-        ]
+        ],
+        "driveway": true
       },
       "visual": null
     },
@@ -5413,7 +5610,8 @@ window.RIJBEWIJS_DATA = {
             350,
             "TROTTOIR"
           ]
-        ]
+        ],
+        "sidewalk": true
       },
       "visual": null
     },
@@ -5468,7 +5666,8 @@ window.RIJBEWIJS_DATA = {
             350,
             "PECHSTROOK"
           ]
-        ]
+        ],
+        "shoulder": true
       },
       "visual": null
     },
