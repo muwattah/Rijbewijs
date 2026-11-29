@@ -55,14 +55,14 @@ function cross(s){
  else {g+=rect(245,0,150,400,'#c5cac6')+rect(0,125,640,150,'#c5cac6')+rect(265,0,110,400,'#5b6870')+rect(0,145,640,110,'#5b6870');}
  g+=line(320,0,320,145,'#e3e7e8','stroke-width="2" stroke-dasharray="12 10"')+line(320,255,320,400,'#e3e7e8','stroke-width="2" stroke-dasharray="12 10"')+line(0,200,265,200,'#e3e7e8','stroke-width="2" stroke-dasharray="12 10"');if(s.t!=='T')g+=line(375,200,640,200,'#e3e7e8','stroke-width="2" stroke-dasharray="12 10"');
  if(s.dirt==='W'){g+=rect(0,145,265,110,'#bda47d');}
- if(s.rail){g+=line(0,165,640,165,'#263039','stroke-width="3"')+line(0,185,640,185,'#263039','stroke-width="3"');}
+ if(s.rail){const y=s.rail==='lower'?227:173;for(let i=0;i<640;i+=17)g+=rect(i,y-15,4,30,'#aeb3b1');g+=line(0,y-9,640,y-9,'#263039','stroke-width="3"')+line(0,y+9,640,y+9,'#263039','stroke-width="3"');}
  if(s.zebra){const z=s.zebra;for(let i=0;i<8;i++){if(z==='S'||z==='N')g+=rect(268+i*13,z==='S'?263:115,8,21,'#f7f8f6');else g+=rect(z==='E'?383:236,149+i*13,21,8,'#f7f8f6');}}
  if(s.cycle){g+=rect(0,265,640,16,'#bd7060')+line(0,265,640,265,'white','stroke-width="2" stroke-dasharray="8 7"')+line(0,281,640,281,'white','stroke-width="2" stroke-dasharray="8 7"');}
  if(s.sidewalk){g+=rect(238,0,20,400,'#ddd3b7')+line(238,0,238,400,'#fff','stroke-width="2"');}
  for(const [a,code] of Object.entries(s.signs||{})){const [x,y]=approach[a];g+=sign(x,y,code);if(code==='B5'){if(a==='S')g+=line(322,272,375,272,'white','stroke-width="5"');if(a==='E')g+=line(390,146,390,198,'white','stroke-width="5"');if(a==='N')g+=line(265,129,318,129,'white','stroke-width="5"');if(a==='W')g+=line(249,202,249,255,'white','stroke-width="5"');}}
  for(const [a,on] of Object.entries(s.lights||{})){const [x,y]=approach[a];g+=light(x+(s.signs?.[a]?32:0),y);}
  if(s.agent){g+=circle(320,200,14,'#e4bc83','stroke="#152d3a" stroke-width="2"')+rect(307,186,26,28,'#255b80','rx="4"')+line(287,200,353,200,'#255b80','stroke-width="9" stroke-linecap="round"')+circle(320,184,8,'#e9bf86','stroke="#152d3a"')+txt(320,232,'AGENT',11,'#fff');}
- for(const v of s.v||[]){const [id,a,m,type]=v;const p=crossStarts[a];if(!p)continue;const dst=turn[a][m]||turn[a].straight,st=starts[a],en=ends[dst];let d='M'+st.join(' ')+' ';if(m==='straight')d+='L'+en.join(' ');else d+='Q320 200 '+en.join(' ');g+=arrow(d,colors[id]);g+=vehicle(...p,id,type|| (id==='A'?'motor':'car'));}
+ for(const v of s.v||[]){const [id,a,m,type]=v;const p=s.positions?.[id]||crossStarts[a];if(!p)continue;const dst=turn[a][m]||turn[a].straight,st=s.positions?.[id]?[p[0],p[1]+(a==='S'?-30:30)]:starts[a],en=ends[dst];let d='M'+st.join(' ')+' ';if(m==='straight')d+='L'+en.join(' ');else d+='Q320 200 '+en.join(' ');g+=arrow(d,colors[id]);g+=vehicle(...p,id,type|| (id==='A'?'motor':'car'));}
  for(const p of s.extra||[]){const [id,x,y,ang,type,dx,dy]=p;if(dx!==undefined)g+=arrow('M'+x+' '+y+'L'+dx+' '+dy,colors[id]);g+=vehicle(x,y,ang,id,type);}
  if(s.block){g+=rect(285,177,70,45,'#c9b58e','rx="4" stroke="#473d33" stroke-width="2"')+txt(320,204,'FILE',12);}
  return g;
@@ -73,7 +73,7 @@ function road(s){
  if(multi){for(let i=1;i<3;i++)g+=line(0,100+i*200/3,640,100+i*200/3,'white','stroke-width="2" stroke-dasharray="15 12"');}
  else if(!one)g+=line(0,200,640,200,'white','stroke-width="3" '+(s.solid?'':'stroke-dasharray="15 12"'));
  if(s.cycle)g+=rect(0,304,640,19,'#bb6f5c')+line(0,304,640,304,'white','stroke-width="2" stroke-dasharray="10 8"');
- if(s.zebra){for(let i=0;i<10;i++)g+=rect(335,103+i*20,24,11,'#fff');}
+ if(s.zebra){for(let i=0;i<10;i++)g+=rect(335,103+i*20,24,11,'#fff');} if(s.cycleCross){for(let i=0;i<9;i++){g+=rect(326,105+i*22,7,10,'#fff')+rect(365,105+i*22,7,10,'#fff');}}
  if(s.rail){for(let i=0;i<12;i++)g+=rect(305,95+i*19,52,5,'#b2a288');g+=line(319,85,319,315,'#273842','stroke-width="4"')+line(343,85,343,315,'#273842','stroke-width="4"');}
  if(s.obstacle)g+=rect(s.obstacle[0],s.obstacle[1],s.obstacle[2],s.obstacle[3],'#bcb09d','rx="4" stroke="#273842" stroke-width="2"')+txt(s.obstacle[0]+s.obstacle[2]/2,s.obstacle[1]+s.obstacle[3]/2+5,s.obstacle[4]||'WERF',11);
  if(s.merge)g+=path('M440 100H640V168H530Z','#c5cac6','#fff','stroke-width="2"');
@@ -86,7 +86,7 @@ function road(s){
  for(const [x,y,on] of s.lights||[])g+=light(x,y,on);
  for(const [id,x,y,ang,type,dx,dy] of s.v||[]){if(dx!==undefined)g+=arrow('M'+x+' '+y+'L'+dx+' '+dy,colors[id]);g+=vehicle(x,y,ang,id,type);}
  for(const [x,y,t] of s.notes||[])g+=rect(x-45,y-12,90,25,'#fff','rx="6" stroke="#657a7a"')+txt(x,y+5,t,12);
- if(s.barrier)g+=rect(300,106,12,87,'#e8e8e8')+Array.from({length:5},(_,i)=>rect(300,107+i*17,12,8,'#c62e35')).join('');
+ if(s.barrier){const y=s.barrier==='lower'?204:106;g+=rect(300,y,12,90,'#e8e8e8')+Array.from({length:5},(_,i)=>rect(300,y+1+i*17,12,8,'#c62e35')).join('');}
  return g;
 }
 function round(s){
