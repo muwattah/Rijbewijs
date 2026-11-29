@@ -16,7 +16,7 @@ function vehicle(x,y,angle,id,type='car'){
  if(type==='motor'){v=rect(-4,-26,8,16,'#18262d','rx="4"')+rect(-4,12,8,15,'#18262d','rx="4"')+rect(-9,-12,18,24,c,'rx="7" stroke="#132f40" stroke-width="1.5"')+line(-15,-11,15,-11,'#1a2631','stroke-width="3"')+circle(0,0,6,'#f1f5f7','stroke="#213645" stroke-width="2"')+rect(-5,-19,10,5,'#fff3b6','rx="2"');}
  else if(type==='bike'){v=rect(-2,-24,4,19,'#19292f','rx="2"')+rect(-2,5,4,19,'#19292f','rx="2"')+line(0,-16,0,17,c,'stroke-width="5"')+line(-10,-13,10,-13,c,'stroke-width="3"')+circle(0,0,6,c,'stroke="#fff" stroke-width="2"');}
  else if(type==='ped'){v=circle(0,-7,7,c,'stroke="#172b35" stroke-width="1"')+rect(-7,1,14,17,c,'rx="5"')+line(-4,15,-9,24,c,'stroke-width="4"')+line(4,15,9,24,c,'stroke-width="4"');}
- else {const long=type==='bus'||type==='tram'?38:27;v=rect(-17,-long,34,long*2,c,'rx="7" stroke="#233b47" stroke-width="2"')+rect(-13,-long+7,26,12,'#b9dbe5','rx="3"')+rect(-13,long-15,26,9,'#b9dbe5','rx="3"')+rect(-16,-long+2,7,4,'#fff2bb','rx="2"')+rect(9,-long+2,7,4,'#fff2bb','rx="2"')+rect(-15,long-5,6,3,'#ffb3a5')+rect(9,long-5,6,3,'#ffb3a5');if(type==='tram')v+=rect(-10,-5,20,10,'#e5e9ec','rx="2"');}
+ else {const long=type==='bus'||type==='tram'?38:type==='ambulance'||type==='van'?32:27;v=rect(-17,-long,34,long*2,c,'rx="7" stroke="#233b47" stroke-width="2"')+rect(-13,-long+7,26,12,'#b9dbe5','rx="3"')+rect(-13,long-15,26,9,'#b9dbe5','rx="3"')+rect(-16,-long+2,7,4,'#fff2bb','rx="2"')+rect(9,-long+2,7,4,'#fff2bb','rx="2"')+rect(-15,long-5,6,3,'#ffb3a5')+rect(9,long-5,6,3,'#ffb3a5');if(type==='tram')v+=rect(-10,-5,20,10,'#e5e9ec','rx="2"');if(type==='ambulance')v+=rect(-16,-long+1,32,8,'#e8e8e8','rx="3"')+rect(-11,-long+2,8,6,'#54c4ff','rx="2"')+rect(3,-long+2,8,6,'#54c4ff','rx="2"')+rect(-12,-7,24,24,'#f5f8ee','rx="4"')+line(-8,5,8,5,'#c73835','stroke-width="6"')+line(0,-3,0,13,'#c73835','stroke-width="6"');if(type==='bus')v+=rect(-14,-4,28,12,'#b9dbe5','rx="2"');}
  return '<g transform="translate('+x+' '+y+') rotate('+angle+')">'+v+'</g>'+labels(x+24,y+18,id);
 }
 function sign(x,y,code){
@@ -71,7 +71,7 @@ function road(s){
  let g=rect(0,0,640,400,'#d7e5cd');
  const multi=s.type==='lanes';const one=s.type==='one';g+=rect(0,88,640,224,'#c5cac6')+rect(0,100,640,200,'#5b6870');
  if(multi){for(let i=1;i<3;i++)g+=line(0,100+i*200/3,640,100+i*200/3,'white','stroke-width="2" stroke-dasharray="15 12"');}
- else if(!one)g+=line(0,200,640,200,'white','stroke-width="3" '+(s.solid?'':'stroke-dasharray="15 12"'));
+ else if(!one&&!s.unmarked)g+=line(0,200,640,200,'white','stroke-width="3" '+(s.solid?'':'stroke-dasharray="15 12"'));
  if(s.cycle)g+=rect(0,304,640,19,'#bb6f5c')+line(0,304,640,304,'white','stroke-width="2" stroke-dasharray="10 8"');
  if(s.zebra){for(let i=0;i<10;i++)g+=rect(335,103+i*20,24,11,'#fff');} if(s.cycleCross){for(let i=0;i<9;i++){g+=rect(326,105+i*22,7,10,'#fff')+rect(365,105+i*22,7,10,'#fff');}}
  if(s.rail){for(let i=0;i<12;i++)g+=rect(305,95+i*19,52,5,'#b2a288');g+=line(319,85,319,315,'#273842','stroke-width="4"')+line(343,85,343,315,'#273842','stroke-width="4"');}
@@ -80,6 +80,7 @@ function road(s){
  if(s.driveway)g+=rect(310,300,65,100,'#b8bebb')+line(310,300,310,400,'#e6e9e7','stroke-width="2"')+line(375,300,375,400,'#e6e9e7','stroke-width="2"');
  if(s.shoulder)g+=rect(0,303,640,65,'#727e84')+line(0,303,640,303,'#fff','stroke-width="4"');
  if(s.sidewalk)g+=rect(0,306,640,55,'#ddd4bd')+line(0,306,640,306,'#ece8df','stroke-width="3"');
+ if(s.busStop){g+=rect(300,303,145,35,'#c8d0d0','rx="4"')+line(300,303,445,303,'#fff','stroke-width="2" stroke-dasharray="8 6"')+rect(405,338,7,37,'#647985')+rect(391,337,35,22,'#155c9d','rx="2"')+txt(409,351,'BUS',10,'white');}
  if(s.parking){g+=rect(0,312,640,55,'#a8b6b7');for(let i=60;i<640;i+=65)g+=line(i,314,i,365,'#fff','stroke-width="2"');}
  if(s.surface==='wet')g+='<g stroke="#86b7d0" stroke-width="2" opacity=".8">'+Array.from({length:22},(_,i)=>'<path d="M'+(15+i*29)+' '+(115+(i*37)%175)+'l16 -6"/>').join('')+'</g>';
  if(s.surface==='oil')g+=path('M300 232q15-24 34-9t33 5q20 25-11 38t-43-6q-21-9-13-28','#263f43','#829b99','stroke-width="2"');
